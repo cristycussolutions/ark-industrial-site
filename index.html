@@ -1,0 +1,959 @@
+<!doctype html>
+<html lang="en-PH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ark Industrial Solutions | Industrial supply, installation and calibration, Philippines</title>
+<meta name="description" content="Ark Industrial Solutions supplies industrial instruments, electrical and mechanical parts from leading brands, then installs, commissions and calibrates them at your plant. Tagaytay City, Cavite, Philippines.">
+<link rel="canonical" href="https://arkindustrialsolutions.com/">
+<meta name="theme-color" content="#08111E">
+<meta name="color-scheme" content="dark light">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ark Industrial Solutions">
+<meta property="og:title" content="Ark Industrial Solutions: the parts your plant runs on, supplied and installed">
+<meta property="og:description" content="Ark Industrial Solutions supplies industrial instruments, electrical and mechanical parts from leading brands, then installs, commissions and calibrates them at your plant. Tagaytay City, Cavite, Philippines.">
+<meta property="og:url" content="https://arkindustrialsolutions.com/">
+<meta property="og:image" content="https://arkindustrialsolutions.com/og-image.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_PH">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ark Industrial Solutions">
+<meta name="twitter:description" content="Ark Industrial Solutions supplies industrial instruments, electrical and mechanical parts from leading brands, then installs, commissions and calibrates them at your plant. Tagaytay City, Cavite, Philippines.">
+<meta name="twitter:image" content="https://arkindustrialsolutions.com/og-image.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/archivo-wide-caps.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["Organization", "LocalBusiness"], "@id": "https://arkindustrialsolutions.com/#org", "name": "Ark Industrial Solutions Corporation", "alternateName": ["Ark Industrial Solutions", "Ark Industrial"], "url": "https://arkindustrialsolutions.com/", "logo": "https://arkindustrialsolutions.com/icon-512.png", "image": "https://arkindustrialsolutions.com/og-image.jpg", "description": "Ark Industrial Solutions supplies industrial instruments, electrical and mechanical parts from leading brands, then installs, commissions and calibrates them at your plant. Tagaytay City, Cavite, Philippines.", "email": "sales@arkindustrialsolutions.com", "telephone": "+63 962 503 4631", "address": {"@type": "PostalAddress", "streetAddress": "Unit 101, La Bella Lifestyle Building, 120 Purok 133, Barangay Neogan", "addressLocality": "Tagaytay City", "addressRegion": "Cavite", "postalCode": "2120", "addressCountry": "PH"}, "areaServed": {"@type": "Country", "name": "Philippines"}, "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "telephone": "+63 962 503 4631", "email": "sales@arkindustrialsolutions.com", "availableLanguage": ["English", "Filipino"]}, {"@type": "ContactPoint", "contactType": "sales", "telephone": "+63 928 506 7431"}], "knowsAbout": ["Process instrumentation", "Industrial automation", "Industrial electrical products", "Mechanical equipment and spares", "Calibration", "Installation and commissioning"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Industrial supply and services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Industrial parts and instrument supply"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Installation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Commissioning"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Calibration"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Turnkey projects"}}]}}, {"@type": "WebSite", "@id": "https://arkindustrialsolutions.com/#site", "url": "https://arkindustrialsolutions.com/", "name": "Ark Industrial Solutions", "publisher": {"@id": "https://arkindustrialsolutions.com/#org"}, "inLanguage": "en-PH"}]}</script>
+<style>:root{color-scheme:dark}html,body{margin:0}img{max-width:100%}[hidden]{display:none!important}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
+
+<style>
+@font-face{font-family:"Ark Wide";src:url(fonts/archivo-wide-caps.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:"Ark Geist";src:url(fonts/geist-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+/* Layout: a dark, quiet stage. The hero is a large power plant drawn as a slowly turning gold 3D wireframe, with steam rising and a pulse running along the pipe rack. Services follow as full-height cards that stack as you scroll; light paper bands carry the catalog and brands. One family (Geist) at modest sizes, tight tracking, gold used sparingly. */
+:root{
+  --ink:#08111E; --ink-2:#0E1A2C; --ink-3:#14233A; --rule:rgba(232,236,241,.12); --rule-2:rgba(232,236,241,.22);
+  --fg:#E8ECF1; --fg-2:#A9B4C2; --fg-3:#7D8A9B;
+  --gold:#D6A84F; --gold-hi:#E6BF72; --gold-ink:#7A5718;
+  --paper:#EDF0F3; --paper-2:#E1E6EB; --text:#0F1B2B; --slate:#43505F; --line:#D0D7DF;
+  --ok:#1E6B4A; --err:#A3341F;
+  --f:"Ark Geist",Geist,"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --gl:max(16px,env(safe-area-inset-left,0px)); --gr:max(16px,env(safe-area-inset-right,0px));
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:76px}
+body{background:var(--ink);color:var(--fg);font:400 16px/1.6 var(--f);-webkit-font-smoothing:antialiased;letter-spacing:-.005em}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:80;background:var(--ink)}
+.grain{position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.035;background:url(img/grain.png)}
+h1,h2,h3,h4,p{margin:0}
+h1,h2{font-weight:500;letter-spacing:-.045em;line-height:1.02;text-wrap:balance}
+h2{font-size:clamp(30px,3.7vw,52px)}
+h3{font-weight:500;letter-spacing:-.025em;line-height:1.15}
+a{color:inherit}
+img{max-width:100%;display:block}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1360px;margin:0 auto;padding-left:var(--gl);padding-right:var(--gr)}
+@media (min-width:760px){.wrap{padding-left:max(40px,env(safe-area-inset-left,0px));padding-right:max(40px,env(safe-area-inset-right,0px))}}
+.sec{padding-block:clamp(56px,7vw,104px)}
+.light{background:var(--paper);color:var(--text);color-scheme:light}
+.muted{color:var(--fg-2)}
+.light .muted{color:var(--slate)}
+.lede{font-size:clamp(16px,1.25vw,18px);line-height:1.6;max-width:52ch;color:var(--fg-2)}
+.light .lede{color:var(--slate)}
+.label{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--fg-3);letter-spacing:.01em}
+.light .label{color:var(--slate)}
+.label::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:16px;top:16px;z-index:99;background:var(--gold);color:var(--ink);padding:10px 14px;font-weight:600}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 64px;align-items:end;margin-bottom:clamp(28px,3.4vw,48px)}
+.head .label{grid-column:1/-1}
+.head .lede{justify-self:end}
+.head-art{grid-template-columns:minmax(0,1fr) minmax(0,1fr) clamp(120px,13vw,190px)}
+.head-art .label{grid-column:1/-1}
+.head-art .lede{justify-self:start}
+.head-art .art{grid-column:3;grid-row:2;width:100%;aspect-ratio:1;align-self:center}
+@media (max-width:880px){.head{grid-template-columns:minmax(0,1fr)}.head .lede{justify-self:start}.head-art{grid-template-columns:minmax(0,1fr) 112px}.head-art h2{grid-column:1;grid-row:2}.head-art .art{grid-column:2;grid-row:2}.head-art .lede{grid-column:1/-1;grid-row:3}.head-art{align-items:center}}
+@media (max-width:560px){.head-art{grid-template-columns:minmax(0,1fr) 76px}.head-art .label{grid-column:1;grid-row:1}.head-art .art{grid-column:2;grid-row:1/span 1;align-self:end}.head-art h2{grid-column:1/-1;grid-row:2}}
+.up{transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .up.pre{opacity:0;transform:translateY(28px)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font:500 15px/1 var(--f);letter-spacing:-.01em;text-decoration:none;cursor:pointer;border:1px solid transparent;white-space:nowrap;transition:background .25s,color .25s,border-color .25s}
+.btn svg{width:16px;height:16px;flex:none;transition:transform .25s}
+.btn:hover svg.arr{transform:translateX(3px)}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-gold:hover{background:var(--gold-hi)}
+.btn-line{border-color:var(--rule-2);color:var(--fg)}
+.btn-line:hover{border-color:var(--fg)}
+.light .btn-line{border-color:#B9C3CE;color:var(--text)}
+.light .btn-line:hover{border-color:var(--text)}
+.btn-dark{background:var(--ink);color:var(--fg)}
+.btn-dark:hover{background:var(--ink-3)}
+.btn-sm{min-height:40px;padding:0 16px;font-size:14px}
+
+/* header */
+.hdr{position:sticky;top:env(safe-area-inset-top,0px);z-index:70;background:rgba(8,17,30,.78);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border-bottom:1px solid var(--rule)}
+.hdr .wrap{display:flex;align-items:center;gap:18px;min-height:68px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--fg);flex:none}
+.brand svg{width:38px;height:38px;flex:none}
+.brand .wm-ark{font-family:"Ark Wide","Arial Black",sans-serif;font-weight:800;font-stretch:125%;font-variation-settings:"wdth" 125;font-size:23px;letter-spacing:.02em;line-height:1;color:#fff}
+.brand .wm-rule{width:1.5px;height:30px;background:var(--gold);flex:none}
+.brand .wm-sub{white-space:nowrap;font-family:"Ark Wide",var(--f);font-weight:500;font-stretch:112%;font-variation-settings:"wdth" 112;font-size:9.5px;letter-spacing:.2em;line-height:1.45;color:#9AA7B6;text-transform:uppercase}
+.brand.big svg{width:64px;height:64px}
+.brand.big .wm-ark{font-size:40px}
+.brand.big .wm-rule{height:52px;width:2px}
+.brand.big .wm-sub{font-size:13px}
+@media (max-width:420px){.hdr .brand .wm-sub,.hdr .brand .wm-rule{display:none}}
+@media (max-width:520px){.brand.big{flex-wrap:wrap;row-gap:10px}.brand.big svg{width:48px;height:48px}.brand.big .wm-ark{font-size:30px}.brand.big .wm-rule{display:none}.brand.big .wm-sub{flex-basis:100%;font-size:11px}}
+.nav{display:flex;gap:2px;margin-left:auto}
+.nav a{padding:8px 12px;border-radius:999px;text-decoration:none;font-size:14px;color:var(--fg-2);transition:color .2s,background .2s}
+.nav a:hover{color:var(--fg);background:var(--ink-3)}
+.hdr-call{font-size:14px;color:var(--fg-2);text-decoration:none;margin-left:6px;font-variant-numeric:tabular-nums}
+.hdr-call:hover{color:var(--gold-hi)}
+.menu-btn{display:none;margin-left:auto;background:none;border:1px solid var(--rule-2);color:var(--fg);border-radius:999px;min-height:40px;padding:0 16px;font:500 14px var(--f);cursor:pointer}
+@media (max-width:1100px){.hdr-call{display:none}}
+@media (max-width:920px){
+  .nav{position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;background:var(--ink);border-bottom:1px solid var(--rule);padding:6px var(--gr) 16px var(--gl);display:none}
+  .nav.open{display:flex}
+  .nav a{padding:15px 4px;font-size:17px;border-radius:0;border-bottom:1px solid var(--rule)}
+  .menu-btn{display:inline-flex;align-items:center}
+}
+@media (max-width:520px){.hdr .btn{display:none}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--rule)}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(8,17,30,.94) 0%,rgba(8,17,30,.7) 30%,rgba(8,17,30,0) 46%),linear-gradient(0deg,rgba(8,17,30,.7) 0%,rgba(8,17,30,0) 18%)}
+.hero-in{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,clamp(440px,42vw,560px)) minmax(0,1fr);min-height:min(calc(100svh - 68px),860px);align-items:center;padding-block:40px 36px}
+.hero h1{font-size:clamp(34px,4.1vw,58px);margin-top:16px}
+.hero h1 em{font-style:normal;color:var(--fg-2)}
+.hero .lede{margin-top:18px}
+.quick{margin-top:26px;display:grid;gap:10px}
+.quick p{font-size:13px;color:var(--fg-3)}
+.quick div{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--rule-2);background:rgba(14,26,44,.6);color:var(--fg);font:500 14.5px var(--f);text-decoration:none;transition:border-color .2s,background .2s}
+.chip:hover{border-color:var(--gold);background:rgba(214,168,79,.1)}
+.chip svg{width:14px;height:14px;color:var(--gold)}
+.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:22px}
+.hero-call{font-size:14px;color:var(--fg-2);text-decoration:none}
+.hero-call b{color:var(--fg);font-weight:500;font-variant-numeric:tabular-nums}
+.chat{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:16px;font-size:13.5px;color:var(--fg-3)}
+.ic{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px 0 10px;border-radius:999px;border:1px solid var(--rule-2);background:rgba(14,26,44,.6);color:var(--fg);font:500 14px var(--f);text-decoration:none;transition:border-color .2s,background .2s}
+.ic svg{width:20px;height:20px;flex:none}
+.ic.vb svg{color:#8B7CF6}.ic.wa svg{color:#25D366}
+.ic.vb:hover{border-color:#8B7CF6;background:rgba(115,96,242,.14)}.ic.wa:hover{border-color:#25D366;background:rgba(37,211,102,.12)}
+.light .ic{background:#fff;border-color:var(--line);color:var(--text)}
+.light .ic.vb svg{color:#7360F2}.light .ic.wa svg{color:#1DA851}
+.facts{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:30px;padding-top:18px;border-top:1px solid var(--rule)}
+.facts div{display:grid;gap:0}
+.facts b{font-weight:500;font-size:22px;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.facts span{font-size:12.5px;color:var(--fg-3)}
+.js .hero .rise{opacity:0;transform:translateY(16px);animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
+.js .hero .rise.d1{animation-delay:.08s}.js .hero .rise.d2{animation-delay:.18s}.js .hero .rise.d3{animation-delay:.28s}.js .hero .rise.d4{animation-delay:.4s}
+@keyframes rise{to{opacity:1;transform:none}}
+@media (max-width:900px){
+  .hero-in{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:min(80vw,520px)}
+  .hero::after{background:linear-gradient(0deg,rgba(8,17,30,.96) 42%,rgba(8,17,30,0) 72%)}
+}
+@media (max-width:480px){.hero-cta .btn{width:100%}}
+
+/* brands */
+.brands{padding-block:44px}
+.brands .wrap{display:grid;grid-template-columns:200px minmax(0,1fr);gap:20px 40px;align-items:center}
+.brands p{font-size:14px;color:var(--slate)}
+.belt{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.belt ul{display:flex;gap:64px;align-items:center;width:max-content;margin:0;padding:4px 0;list-style:none;animation:slide 50s linear infinite}
+.belt:hover ul{animation-play-state:paused}
+.belt li{flex:none;height:46px;display:flex;align-items:center}
+.belt img{max-height:34px;width:auto;filter:grayscale(1) contrast(1.05);opacity:.62;transition:filter .3s,opacity .3s}
+.belt li:hover img{filter:none;opacity:1}
+@keyframes slide{to{transform:translateX(-50%)}}
+@media (max-width:760px){.brands .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* stacking service cards */
+.stack{display:grid;gap:0}
+.card{position:sticky;top:calc(92px + var(--i) * 14px);min-height:0;margin-bottom:5vh;background:var(--ink-2);border:1px solid var(--rule);border-radius:28px;overflow:hidden;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);transform-origin:50% 0;will-change:transform}
+.card:last-child{margin-bottom:0}
+.card-txt{padding:clamp(26px,3.4vw,48px);display:flex;flex-direction:column;gap:16px;min-width:0}
+.card-idx{display:flex;justify-content:space-between;font-size:13px;color:var(--fg-3);font-variant-numeric:tabular-nums}
+.card-idx b{font-weight:500;color:var(--gold)}
+.card h3{font-size:clamp(30px,3.4vw,50px);letter-spacing:-.045em;line-height:1.02;margin-top:6px}
+.card p{color:var(--fg-2);max-width:44ch}
+.card ul{list-style:none;padding:0;margin:0;display:grid;border-top:1px solid var(--rule)}
+.card li{padding:11px 0;border-bottom:1px solid var(--rule);font-size:15px;display:flex;justify-content:space-between;gap:12px;color:var(--fg)}
+.card li span{color:var(--fg-3);font-size:13px;white-space:nowrap}
+.card .btn{align-self:flex-start}
+.card-img{position:relative;min-height:440px}
+.card-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ink-2) 0%,rgba(14,26,44,0) 22%)}
+@media (max-width:880px){
+  .card{grid-template-columns:minmax(0,1fr);position:relative;top:auto;min-height:0;margin-bottom:16px}
+  .card-img{order:-1;aspect-ratio:16/10;min-height:0}
+  .card-img::after{background:linear-gradient(0deg,var(--ink-2) 0%,rgba(14,26,44,0) 35%)}
+  .card h3{margin-top:4px}
+}
+
+/* plans */
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--rule);border-radius:28px;overflow:hidden}
+.plan{display:flex;flex-direction:column;gap:18px;padding:clamp(24px,3vw,40px);border-right:1px solid var(--rule);min-width:0}
+.plan:last-child{border-right:0}
+.plan.rec{background:var(--ink-2)}
+.plan-top{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;color:var(--fg-3)}
+.plan-top em{font-style:normal;color:var(--ink);background:var(--gold);padding:4px 10px;border-radius:999px;font-weight:500}
+.plan h3{font-size:clamp(26px,2.4vw,34px);letter-spacing:-.04em}
+.plan .for{color:var(--fg-2);font-size:15px}
+.plan ul{list-style:none;padding:0;margin:4px 0 0;flex:1}
+.plan li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--rule);font-size:15px}
+.plan li svg{width:16px;height:16px;margin-top:4px}
+.plan li.no{color:var(--fg-3)}
+.plan li.opt span em{font-style:normal;color:var(--gold)}
+.plan .btn{align-self:stretch}
+@media (max-width:980px){.plans{grid-template-columns:minmax(0,1fr)}.plan{border-right:0;border-bottom:1px solid var(--rule)}.plan:last-child{border-bottom:0}}
+
+/* catalog (light) */
+.cat-hero{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:21/8;margin-bottom:16px;background:#0D1A33}
+.cat-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 55%}
+.cat-hero div{position:absolute;left:clamp(20px,3vw,40px);bottom:clamp(20px,3vw,36px);max-width:34ch;color:var(--fg)}
+.cat-hero b{display:block;font-weight:500;font-size:clamp(20px,2vw,28px);letter-spacing:-.03em;line-height:1.15}
+.cat-hero span{display:block;font-size:14px;color:var(--fg-2);margin-top:8px}
+.cat-hero .btn{margin-top:16px}
+@media (max-width:760px){.cat-hero{aspect-ratio:4/5}.cat-hero img{object-position:72% 50%}.cat-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,17,30,.9) 20%,rgba(8,17,30,0) 60%)}.cat-hero div{z-index:1}}
+.cat{display:grid;grid-template-columns:260px minmax(0,1fr);background:#fff;border:1px solid var(--line);border-radius:28px;overflow:hidden}
+.cat-side{background:#F4F6F8;padding:16px;display:flex;flex-direction:column;gap:4px;border-right:1px solid var(--line)}
+.side-art{position:relative;margin:auto 0 0;flex:1 1 auto;min-height:240px;max-height:440px;pointer-events:none}
+.side-art img{position:absolute;left:50%;bottom:0;width:100%;max-width:210px;height:auto;transform:translateX(-50%) translateY(8px);opacity:0;transition:opacity .6s ease,transform .8s ease;-webkit-mask-image:radial-gradient(ellipse 72% 68% at 50% 58%,#000 52%,transparent 100%);mask-image:radial-gradient(ellipse 72% 68% at 50% 58%,#000 52%,transparent 100%)}
+.side-art img.on{opacity:.92;transform:translateX(-50%)}
+.search{position:relative;margin-bottom:8px}
+.search input{width:100%;min-height:46px;border:1px solid var(--line);border-radius:999px;background:#fff;padding:0 14px 0 42px;font:400 15px var(--f);color:var(--text)}
+.search input:focus{outline:none;border-color:var(--text)}
+.search svg{position:absolute;left:15px;top:50%;width:16px;height:16px;transform:translateY(-50%);color:var(--slate)}
+.tab{display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;width:100%;min-height:44px;padding:9px 14px;border:0;border-radius:12px;background:none;font:500 14.5px/1.25 var(--f);color:var(--slate);cursor:pointer}
+.tab span{font-weight:400;font-size:13px;font-variant-numeric:tabular-nums}
+.tab:hover{background:var(--paper-2);color:var(--text)}
+.tab[aria-selected="true"]{background:var(--text);color:#fff}
+.tab[aria-selected="true"] span{color:var(--gold)}
+.cat-main{padding:clamp(22px,3vw,36px);min-width:0}
+.cat-main h3{font-size:26px;letter-spacing:-.035em}
+.cat-intro{color:var(--slate);margin-top:6px;font-size:15px;max-width:62ch}
+.groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:26px 32px;margin-top:26px}
+.group h4{margin:0 0 6px;font-weight:500;font-size:13px;color:var(--gold-ink)}
+.group ul{list-style:none;margin:0;padding:0}
+.group li{padding:6px 0;border-bottom:1px solid #E7EBEF;font-size:14.5px;line-height:1.35}
+.group li mark{background:#F3E2BC;color:inherit;border-radius:3px}
+.more{margin-top:8px;background:none;border:0;padding:6px 0;font:500 14px var(--f);color:var(--text);cursor:pointer;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+.cat-foot{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center;justify-content:space-between;margin-top:28px;padding-top:20px;border-top:1px solid var(--line)}
+.cat-foot p{color:var(--slate);font-size:14.5px;max-width:52ch}
+.empty{padding:20px;border:1px dashed var(--line);border-radius:14px;margin-top:20px;color:var(--slate)}
+@media (max-width:880px){.side-art{display:none}.cat{grid-template-columns:minmax(0,1fr)}.cat-side{border-right:0;border-bottom:1px solid var(--line)}.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}.tab{width:auto;flex:none;white-space:nowrap}}
+
+/* calculator */
+.calc-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.calc-box{border:1px solid var(--rule);border-radius:28px;padding:clamp(22px,3vw,40px);display:grid;gap:22px;background:var(--ink-2)}
+.field{display:grid;gap:6px}
+.field label{font-size:14px;color:var(--fg-2);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.field output{color:var(--fg);font-weight:500;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;accent-color:var(--gold);height:26px}
+.total{border-top:1px solid var(--rule);padding-top:18px}
+.total small{font-size:13px;color:var(--fg-3)}
+.total b{display:block;font-weight:500;font-size:clamp(40px,5vw,64px);letter-spacing:-.05em;line-height:1.05;color:var(--gold);font-variant-numeric:tabular-nums;margin-top:4px;overflow-wrap:anywhere}
+.total p{font-size:13px;color:var(--fg-3);margin-top:6px}
+.calc ul{list-style:none;padding:0;margin:28px 0 0;display:grid;border-top:1px solid var(--rule)}
+.calc li{padding:14px 0;border-bottom:1px solid var(--rule);color:var(--fg-2);font-size:15px}
+.calc li b{color:var(--fg);font-weight:500}
+.calc-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+@media (max-width:880px){.calc-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* industries */
+.ind-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:28px;margin:0;padding:0;border-top:1px solid var(--rule)}
+.ind-grid li{list-style:none;padding:12px 0;border-bottom:1px solid var(--rule);font-size:15.5px;letter-spacing:-.01em}
+@media (max-width:980px){.ind-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* team */
+.team-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.person{display:grid;grid-template-columns:56px minmax(0,1fr);gap:4px 16px;align-items:center;padding:20px 22px;border:1px solid var(--line);border-radius:22px;background:#fff}
+.av{grid-row:span 2;align-self:start;width:56px;height:56px;border-radius:50%;background:var(--text);color:var(--gold);display:grid;place-items:center;font-weight:500;font-size:20px;letter-spacing:-.02em}
+.person h3{font-size:20px}
+.person p{font-size:14px;color:var(--slate)}
+.person{align-content:start}
+.person .links{grid-column:2;display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin-top:6px;min-width:0}
+.person .ics{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.person .ics a.ic{border-bottom:1px solid var(--line);font-size:13px;min-height:36px}
+.person .links>a{font-size:14px;font-weight:500;text-decoration:none;color:var(--text);border-bottom:1px solid var(--gold);overflow-wrap:anywhere}
+.why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:56px}
+.why div{border-top:1px solid var(--text);padding-top:16px}
+.why h3{font-size:18px;margin-bottom:6px}
+.why p{font-size:14.5px;color:var(--slate)}
+.mission{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:40px}
+.mission div{padding:22px 24px;border-radius:22px;background:var(--paper-2)}
+.mission small{font-size:13px;color:var(--gold-ink)}
+.mission p{margin-top:6px;font-size:16px;letter-spacing:-.01em}
+@media (max-width:980px){.why{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.team-grid,.mission{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:480px){.why{grid-template-columns:minmax(0,1fr)}}
+
+/* contact: three-step quote */
+.contact-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.85fr);gap:16px;align-items:stretch}
+.aside{align-content:start}
+.wiz-col{display:flex;flex-direction:column;gap:16px;min-width:0}
+.wiz-art{position:relative;flex:1 1 0;min-height:0;margin:0;border-radius:28px;overflow:hidden}
+.wiz-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 62%;opacity:.5;-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 38%,#000 70%,transparent 100%),linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);mask-image:linear-gradient(180deg,transparent 0%,#000 38%,#000 70%,transparent 100%);}
+.wiz{background:var(--paper);color:var(--text);color-scheme:light;border-radius:28px;padding:clamp(20px,2.6vw,32px)}
+.wiz-top{display:flex;align-items:center;gap:14px;margin-bottom:18px;font-size:13px;color:var(--slate);font-variant-numeric:tabular-nums}
+.wiz-bar{flex:1;height:3px;border-radius:3px;background:var(--line);overflow:hidden}
+.wiz-bar i{display:block;height:100%;width:33.3%;background:var(--gold);transition:width .4s ease}
+.st{border:0;padding:0;margin:0;min-width:0}
+.st legend{font-weight:500;font-size:clamp(20px,2vw,26px);letter-spacing:-.03em;padding:0;margin-bottom:14px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.choice{display:grid;gap:2px;text-align:left;padding:16px 18px;border:1px solid var(--line);border-radius:16px;background:#fff;cursor:pointer;font:inherit;color:var(--text);transition:border-color .2s,box-shadow .2s}
+.choice b{font-weight:500;font-size:15.5px}
+.choice span{font-size:13px;color:var(--slate)}
+.choice:hover{border-color:var(--text)}
+.choice[aria-checked="true"]{border-color:var(--text);box-shadow:inset 0 0 0 1px var(--text)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.f{display:grid;gap:6px;min-width:0}
+.f.full{grid-column:1/-1}
+.f label,.f .lbl{font-weight:500;font-size:13.5px}
+.f label i{color:var(--err);font-style:normal}
+.inp{width:100%;min-height:48px;border:1px solid var(--line);border-radius:14px;background:#fff;padding:10px 14px;font:400 15px var(--f);color:var(--text)}
+textarea.inp{min-height:104px;resize:vertical}
+.inp:focus{outline:none;border-color:var(--text);box-shadow:0 0 0 3px rgba(214,168,79,.3)}
+.inp[aria-invalid="true"]{border-color:var(--err)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#fff;font:500 14px var(--f);color:var(--slate);cursor:pointer}
+.seg button[aria-checked="true"]{background:var(--text);border-color:var(--text);color:#fff}
+.nav-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-top:18px}
+.nav-row .back{background:none;border:0;font:500 14px var(--f);color:var(--slate);cursor:pointer;padding:10px 0}
+.nav-row .hint{font-size:13px;color:var(--slate);max-width:40ch}
+.msg{border-radius:12px;padding:13px 15px;font-size:14.5px;margin-top:14px}
+.msg.err{background:#F6E1DB;color:var(--err)}
+.msg.ok{background:#DDEFE5;color:var(--ok)}
+.msg.note{background:#F7EDD6;color:#5C4210}
+.recap{font-size:13.5px;color:var(--slate);margin:-6px 0 14px}
+.recap b{color:var(--text);font-weight:500}
+.aside{display:grid;gap:16px}
+.call{display:block;border-radius:28px;padding:22px 24px;background:var(--gold);color:var(--ink);text-decoration:none}
+.call>a{display:block;color:inherit;text-decoration:none}
+.call .call-ics{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.call .ic{background:var(--ink);border-color:var(--ink);color:var(--fg)}
+.call .ic:hover{background:var(--ink-3);border-color:var(--ink-3)}
+.call small{font-size:13px}
+.call b{display:block;font-weight:500;font-size:clamp(28px,3vw,36px);letter-spacing:-.04em;margin-top:2px;font-variant-numeric:tabular-nums}
+.call span{display:block;font-size:13.5px;margin-top:2px}
+.box{border:1px solid var(--rule);border-radius:28px;padding:4px 24px}
+.row{display:grid;gap:2px;padding:13px 0;border-bottom:1px solid var(--rule)}
+.row:last-child{border-bottom:0}
+.row small{font-size:12.5px;color:var(--fg-3)}
+.row a,.row span{font-size:15px;color:var(--fg);text-decoration:none;overflow-wrap:anywhere}
+.row a{justify-self:start;border-bottom:1px solid var(--gold)}
+.box ol{margin:0;padding:12px 0 16px 18px;display:grid;gap:4px;color:var(--fg-2);font-size:14.5px}
+.box h3{font-size:16px;padding-top:16px}
+@media (max-width:960px){.contact-grid{grid-template-columns:minmax(0,1fr)}.wiz-art{display:none}}
+@media (max-width:560px){.opts,.grid2{grid-template-columns:minmax(0,1fr)}.nav-row .btn{width:100%}}
+
+/* footer */
+.ftr{border-top:1px solid var(--rule);padding-block:48px calc(36px + env(safe-area-inset-bottom,0px));color:var(--fg-3);font-size:14px;overflow:hidden}
+.ftr-grid{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(2,minmax(0,1fr));gap:28px}
+.ftr p{max-width:44ch}
+.ftr h3{font-size:13px;color:var(--fg);margin-bottom:10px;font-weight:500}
+.ftr ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.ftr a{text-decoration:none}
+.ftr a:hover{color:var(--gold-hi)}
+.ftr .brand{margin-bottom:14px}
+.wm{display:block;width:100%;height:auto;margin-top:40px;opacity:.9}
+.legal{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;border-top:1px solid var(--rule);padding-top:16px;margin-top:20px;font-size:13px}
+@media (max-width:820px){.ftr-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ftr-grid>div:first-child{grid-column:1/-1}}
+@media (max-width:480px){.ftr-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* quick-quote dock: bottom bar on phones, pill on desktop */
+.dock{position:fixed;z-index:75;display:flex;gap:8px;transition:transform .35s ease,opacity .35s ease;right:max(20px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));padding:6px;border-radius:999px;background:rgba(8,17,30,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--rule-2);transform:translateY(140%);opacity:0}
+.dock.show{transform:none;opacity:1}
+.dock .btn{min-height:42px}
+@media (max-width:760px){.dock{left:0;right:0;bottom:0;border-radius:0;border-width:1px 0 0;padding:10px var(--gr) calc(10px + env(safe-area-inset-bottom,0px)) var(--gl)}.dock .btn{flex:1;min-height:46px}.ftr{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:0s!important;animation-delay:0s!important;transition:none!important}
+  .belt ul{animation:none!important;flex-wrap:wrap;width:auto;gap:28px 40px}
+  .js .up.pre{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="badge" viewBox="0 0 400 400">
+      <circle cx="200" cy="200" r="200" fill="#D6A84F"/>
+      <circle cx="172" cy="158" r="40" fill="none" stroke="#0F1B2B" stroke-width="13"/>
+      <circle cx="228" cy="158" r="40" fill="none" stroke="#0F1B2B" stroke-width="13"/>
+      <path d="M188.9 121.7 A40 40 0 0 1 208.25 141.1" fill="none" stroke="#D6A84F" stroke-width="23"/>
+      <path d="M188.9 121.7 A40 40 0 0 1 208.25 141.1" fill="none" stroke="#0F1B2B" stroke-width="13"/>
+      <path d="M211.5 194.4 A40 40 0 0 1 191.9 175.3" fill="none" stroke="#D6A84F" stroke-width="23"/>
+      <path d="M211.5 194.4 A40 40 0 0 1 191.9 175.3" fill="none" stroke="#0F1B2B" stroke-width="13"/>
+      <path d="M86 216 H314 L284 278 Q278 290 264 290 H136 Q122 290 116 278 Z" fill="#0F1B2B" stroke="#0F1B2B" stroke-width="4" stroke-linejoin="round"/>
+      <text x="201.5" y="271" text-anchor="middle" font-family="Ark Geist, Arial, sans-serif" font-weight="700" font-size="50" letter-spacing="3" fill="#D6A84F">ARK</text>
+    </symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.5h2.6l1.4 4-2 1.3a12 12 0 006.6 6.6l1.3-2 4 1.4v2.6a2 2 0 01-2.2 2A17 17 0 014.6 5.7a2 2 0 012-2.2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-viber" viewBox="0 0 24 24"><path fill="currentColor" d="M11.4 0C9.473.028 5.333.344 3.02 2.467 1.302 4.187.696 6.7.633 9.817.57 12.933.488 18.776 6.12 20.36h.003l-.004 2.416s-.037.977.61 1.177c.777.242 1.234-.5 1.98-1.302.407-.44.972-1.084 1.397-1.58 3.85.326 6.812-.416 7.15-.525.776-.252 5.176-.816 5.892-6.657.74-6.02-.36-9.83-2.34-11.546-.596-.55-3.006-2.3-8.375-2.323 0 0-.395-.025-1.037-.017zm.058 1.693c.545-.004.88.017.88.017 4.542.02 6.717 1.388 7.222 1.846 1.675 1.435 2.53 4.868 1.906 9.897v.002c-.604 4.878-4.174 5.184-4.832 5.395-.28.09-2.882.737-6.153.524 0 0-2.436 2.94-3.197 3.704-.12.12-.26.167-.352.144-.13-.033-.166-.188-.165-.414l.02-4.018c-4.762-1.32-4.485-6.292-4.43-8.895.054-2.604.543-4.738 1.996-6.173 1.96-1.773 5.474-2.018 7.11-2.03zm.38 2.602c-.167 0-.303.135-.304.302 0 .167.133.303.3.305 1.624.01 2.946.537 4.028 1.592 1.073 1.046 1.62 2.468 1.633 4.334.002.167.14.3.307.3.166-.002.3-.138.3-.304-.014-1.984-.618-3.596-1.816-4.764-1.19-1.16-2.692-1.753-4.447-1.765zm-3.96.695c-.19-.032-.4.005-.616.117l-.01.002c-.43.247-.816.562-1.146.932-.002.004-.006.004-.008.008-.267.323-.42.638-.46.948-.008.046-.01.093-.007.14 0 .136.022.27.065.4l.013.01c.135.48.473 1.276 1.205 2.604.42.768.903 1.5 1.446 2.186.27.344.56.673.87.984l.132.132c.31.308.64.6.984.87.686.543 1.418 1.027 2.186 1.447 1.328.733 2.126 1.07 2.604 1.206l.01.014c.13.042.265.064.402.063.046.002.092 0 .138-.008.31-.036.627-.19.948-.46.004 0 .003-.002.008-.005.37-.33.683-.72.93-1.148l.003-.01c.225-.432.15-.842-.18-1.12-.004 0-.698-.58-1.037-.83-.36-.255-.73-.492-1.113-.71-.51-.285-1.032-.106-1.248.174l-.447.564c-.23.283-.657.246-.657.246-3.12-.796-3.955-3.955-3.955-3.955s-.037-.426.248-.656l.563-.448c.277-.215.456-.737.17-1.248-.217-.383-.454-.756-.71-1.115-.25-.34-.826-1.033-.83-1.035-.137-.165-.31-.265-.502-.297zm4.49.88c-.158.002-.29.124-.3.282-.01.167.115.312.282.324 1.16.085 2.017.466 2.645 1.15.63.688.93 1.524.906 2.57-.002.168.13.306.3.31.166.003.305-.13.31-.297.025-1.175-.334-2.193-1.067-2.994-.74-.81-1.777-1.253-3.05-1.346h-.024zm.463 1.63c-.16.002-.29.127-.3.287-.008.167.12.31.288.32.523.028.875.175 1.113.422.24.245.388.62.416 1.164.01.167.15.295.318.287.167-.008.295-.15.287-.317-.03-.644-.215-1.178-.58-1.557-.367-.378-.893-.574-1.52-.607h-.018z"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-yes" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#D6A84F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-no" viewBox="0 0 24 24"><path d="M7 12h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 6v12M6 12h12" stroke="#D6A84F" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr" id="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><svg aria-hidden="true"><use href="#badge"/></svg><span class="wm-ark">ARK</span><span class="wm-rule" aria-hidden="true"></span><span class="wm-sub">Industrial Solutions<br>Corporation</span></a>
+    <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#plans">Packages</a>
+      <a href="#catalog">Products</a>
+      <a href="#industries">Industries</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="hdr-call" href="tel:+639625034631">0962 503 4631</a>
+    <a class="btn btn-gold btn-sm" href="#contact" data-need="">Get a quote</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="hero" aria-labelledby="heroTitle">
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div>
+      <p class="label rise">Supply, installation and commissioning for Philippine plants</p>
+      <h1 id="heroTitle" class="rise d1">The parts your plant runs on, <em>supplied and installed.</em></h1>
+      <p class="lede rise d2">Instruments, electrical and mechanical parts from the brands your engineers already specify. We deliver them, fit them, and stay until the loop is running.</p>
+      <div class="quick rise d3">
+        <p>Start your quote: what do you need today?</p>
+        <div>
+          <a class="chip" href="#contact" data-need="Product supply">Replace a part <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="chip" href="#contact" data-need="Supply + installation">Supply and install <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="chip" href="#contact" data-need="Turnkey project">Plan a project <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="hero-cta rise d3">
+        <a class="btn btn-gold" href="#contact" data-need="">Get a quote <svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="hero-call" href="tel:+639625034631">or call <b>0962 503 4631</b></a>
+      </div>
+      <div class="chat rise d3">
+        <span>Or message Sandra on</span>
+        <a class="ic vb" href="viber://chat?number=%2B639625034631" aria-label="Message Sandra on Viber, 0962 503 4631"><svg aria-hidden="true"><use href="#i-viber"/></svg>Viber</a>
+        <a class="ic wa" href="https://wa.me/639625034631" target="_blank" rel="noopener" aria-label="Message Sandra on WhatsApp, 0962 503 4631"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+      </div>
+      <div class="facts rise d4">
+        <div><b>14</b><span>Partner brands</span></div>
+        <div><b id="factCount">169</b><span>Products listed</span></div>
+        <div><b>4</b><span>Services, one quote</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="brands light" aria-labelledby="brandsTitle">
+  <div class="wrap">
+    <p><span id="brandsTitle" style="color:var(--text);font-weight:500">Partner brands.</span> Names your engineers already specify.</p>
+    <div class="belt"><ul id="belt"><li><img src="img/brands/siemens.webp" alt="Siemens" loading="lazy" decoding="async" width="260" height="42"></li><li><img src="img/brands/danfoss.webp" alt="Danfoss" loading="lazy" decoding="async" width="260" height="102"></li><li><img src="img/brands/rosemount.webp" alt="Rosemount" loading="lazy" decoding="async" width="260" height="39"></li><li><img src="img/brands/yokogawa.webp" alt="Yokogawa" loading="lazy" decoding="async" width="260" height="34"></li><li><img src="img/brands/endress-hauser.webp" alt="Endress+Hauser" loading="lazy" decoding="async" width="260" height="53"></li><li><img src="img/brands/samson.webp" alt="Samson" loading="lazy" decoding="async" width="107" height="110"></li><li><img src="img/brands/pennant.webp" alt="Pennant" loading="lazy" decoding="async" width="260" height="92"></li><li><img src="img/brands/abb.webp" alt="ABB" loading="lazy" decoding="async" width="260" height="101"></li><li><img src="img/brands/kirloskar.webp" alt="Kirloskar" loading="lazy" decoding="async" width="260" height="84"></li><li><img src="img/brands/grasso.webp" alt="Grasso" loading="lazy" decoding="async" width="252" height="110"></li><li><img src="img/brands/vatac.webp" alt="Vatac" loading="lazy" decoding="async" width="260" height="62"></li><li><img src="img/brands/atlas-copco.webp" alt="Atlas Copco" loading="lazy" decoding="async" width="228" height="110"></li><li><img src="img/brands/sick.webp" alt="SICK" loading="lazy" decoding="async" width="260" height="91"></li><li><img src="img/brands/schneider-electric.webp" alt="Schneider Electric" loading="lazy" decoding="async" width="260" height="77"></li></ul></div>
+  </div>
+</section>
+
+<section class="sec" id="services" aria-labelledby="svcTitle">
+  <div class="wrap">
+    <div class="head up">
+      <p class="label">Services</p>
+      <h2 id="svcTitle">From the purchase order to a running loop.</h2>
+      <p class="lede">Most jobs start with supply. Many end with our crew on site. Calibration keeps it all reading true afterwards.</p>
+    </div>
+    <div class="stack" id="stack">
+      <article class="card" style="--i:0">
+        <div class="card-txt">
+          <div class="card-idx"><b>01</b><span>of 04</span></div>
+          <h3>Supply</h3>
+          <p>Instruments, automation, electrical and mechanical parts, matched to your datasheet or the nameplate of the unit you're replacing.</p>
+          <ul><li>Process instruments<span>Flow, pressure, level</span></li><li>Valves and actuators<span>Control and on-off</span></li><li>Electrical and drives<span>Panels to motors</span></li></ul>
+          <a class="btn btn-line btn-sm" href="#catalog">Browse products <svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="card-img"><img src="img/warehouse.webp" srcset="img/warehouse-720.webp 720w, img/warehouse.webp 1000w" sizes="(max-width:880px) 100vw, 55vw" decoding="async" alt="Ark staff member checking a new flow meter, control valve and gauges on a pallet before delivery" loading="lazy"></div>
+      </article>
+      <article class="card" style="--i:1">
+        <div class="card-txt">
+          <div class="card-idx"><b>02</b><span>of 04</span></div>
+          <h3>Installation</h3>
+          <p>Our crew mounts, fits and wires what we supply, so the part goes in right the first time.</p>
+          <ul><li>Mounting and fitting<span>Flanged, threaded, wafer</span></li><li>Cabling and termination<span>Field to panel</span></li><li>Site survey<span>Before we order</span></li></ul>
+          <a class="btn btn-gold btn-sm" href="#contact" data-need="Supply + installation">Quote supply + install</a>
+        </div>
+        <div class="card-img"><img src="img/piperack.webp" srcset="img/piperack-720.webp 720w, img/piperack.webp 1536w" sizes="(max-width:880px) 100vw, 55vw" decoding="async" alt="Two Ark technicians installing a pressure transmitter on a pipe rack at sunset" loading="lazy" style="object-position:72% 50%"></div>
+      </article>
+      <article class="card" style="--i:2">
+        <div class="card-txt">
+          <div class="card-idx"><b>03</b><span>of 04</span></div>
+          <h3>Commissioning</h3>
+          <p>Every loop checked end to end, started up with your operators, and handed over running.</p>
+          <ul><li>Loop check<span>Field to control room</span></li><li>Start-up<span>With your operators</span></li><li>Handover<span>Ready to run</span></li></ul>
+          <a class="btn btn-line btn-sm" href="#contact" data-need="Turnkey project">Plan a project</a>
+        </div>
+        <div class="card-img"><img src="img/panelclose.webp" srcset="img/panelclose-720.webp 720w, img/panelclose.webp 1400w" sizes="(max-width:880px) 100vw, 55vw" decoding="async" alt="Inside a newly wired control panel with PLC modules and terminal blocks" loading="lazy"></div>
+      </article>
+      <article class="card" style="--i:3">
+        <div class="card-txt">
+          <div class="card-idx"><b>04</b><span>of 04</span></div>
+          <h3>Calibration</h3>
+          <p>Add it to any order, or send the instruments you already have in service. Each comes back with a certificate for your audit file.</p>
+          <ul><li>Temperature, humidity, pressure<span>Field and bench</span></li><li>Mass, volume, dimensional<span>Lab instruments</span></li><li>Electrical, analytical, density<span>8 parameters</span></li></ul>
+          <a class="btn btn-line btn-sm" href="#contact" data-need="Calibration">Add calibration</a>
+        </div>
+        <div class="card-img"><img src="img/calbench.webp" srcset="img/calbench-720.webp 720w, img/calbench.webp 1400w" sizes="(max-width:880px) 100vw, 55vw" decoding="async" alt="Dry-block calibrator, digital test gauge and handheld process calibrator on a workbench" loading="lazy"></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="plans" aria-labelledby="plansTitle" style="padding-top:0">
+  <div class="wrap">
+    <div class="head head-art up">
+      <p class="label">Packages</p>
+      <h2 id="plansTitle">Pick how much we handle.</h2>
+      <p class="lede">Buy the part, or hand us the whole job. Every option starts with one quote and one contact person.</p>
+      <canvas class="art" id="crate" aria-hidden="true"></canvas>
+    </div>
+    <div class="plans up">
+      <article class="plan">
+        <div class="plan-top"><span>For maintenance crews</span></div>
+        <h3>Supply</h3>
+        <p class="for">You need the right part, fast. Your team fits it.</p>
+        <ul>
+          <li><svg aria-hidden="true"><use href="#i-yes"/></svg>Matched to datasheet or nameplate</li>
+          <li><svg aria-hidden="true"><use href="#i-yes"/></svg>Quote and delivery to site</li>
+          <li class="no"><svg aria-hidden="true"><use href="#i-no"/></svg>Installation</li>
+          <li class="no"><svg aria-hidden="true"><use href="#i-no"/></svg>Commissioning</li>
+          <li class="opt"><svg aria-hidden="true"><use href="#i-plus"/></svg><span>Calibration <em>on request</em></span></li>
+        </ul>
+        <a class="btn btn-line" href="#contact" data-need="Product supply">Quote my parts</a>
+      </article>
+      <article class="plan rec">
+        <div class="plan-top"><span>For replacements</span><em>Recommended</em></div>
+        <h3>Supply + Install</h3>
+        <p class="for">The part arrives and our crew fits it. You sign off a working loop.</p>
+        <ul>
+          <li><svg aria-hidden="true"><use href="#i-yes"/></svg>Matched to datasheet or nameplate</li>
+          <li><svg aria-hidden="true"><use href="#i-yes"/></svg>Quote and delivery to site</li>
+          <li><svg aria-hidden="true"><use href="#i-yes"/></svg>Mounting, fitting and wiring</li>
+          <li><svg aria-hidden="true"><use href="#i-yes"/></svg>Loop check and start-up</li>
+          <li class="opt"><svg aria-hidden="true"><use href="#i-plus"/></svg><span>Calibration <em>on request</em></span></li>
+        </ul>
+        <a class="btn btn-gold" href="#contact" data-need="Supply + installation">Quote supply + install</a>
+      </article>
+      <article class="plan">
+        <div class="plan-top"><span>For new lines and shutdowns</span></div>
+        <h3>Turnkey</h3>
+        <p class="for">One team from survey to handover.</p>
+        <ul>
+          <li><svg aria-hidden="true"><use href="#i-yes"/></svg>Site survey and parts list</li>
+          <li><svg aria-hidden="true"><use href="#i-yes"/></svg>Supply and delivery to site</li>
+          <li><svg aria-hidden="true"><use href="#i-yes"/></svg>Mounting, fitting and wiring</li>
+          <li><svg aria-hidden="true"><use href="#i-yes"/></svg>Commissioning and handover</li>
+          <li><svg aria-hidden="true"><use href="#i-yes"/></svg>Calibration certificates</li>
+        </ul>
+        <a class="btn btn-line" href="#contact" data-need="Turnkey project">Plan a turnkey job</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec light" id="catalog" aria-labelledby="catTitle">
+  <div class="wrap">
+    <div class="head up">
+      <p class="label">Products</p>
+      <h2 id="catTitle">Six product families. One purchase order.</h2>
+      <p class="lede">Search the list, or send us a photo of what you're replacing.</p>
+    </div>
+    <div class="cat-hero up">
+      <img src="img/products.webp" srcset="img/products-720.webp 720w, img/products.webp 1536w" sizes="(max-width:880px) 100vw, 55vw" decoding="async" alt="A pressure transmitter, flow meter, control valve and pressure gauge on display plinths" loading="lazy">
+      <div><b>No part number? Send a nameplate photo.</b><span>It's usually all we need to match the unit.</span><a class="btn btn-gold btn-sm" href="#contact" data-need="Product supply">Send a photo</a></div>
+    </div>
+    <div class="cat">
+      <div class="cat-side">
+        <div class="search"><svg aria-hidden="true"><use href="#i-search"/></svg><label class="sr" for="q">Search products</label><input id="q" type="search" placeholder="Search products" autocomplete="off"></div>
+        <div class="tabs" role="tablist" aria-label="Product families" id="tabs"></div>
+        <figure class="side-art" id="famArt" aria-hidden="true"><img src="img/fam0.webp" alt="" class="on" loading="lazy"><img src="img/fam1.webp" alt="" loading="lazy"><img src="img/fam2.webp" alt="" loading="lazy"><img src="img/fam3.webp" alt="" loading="lazy"><img src="img/fam4.webp" alt="" loading="lazy"><img src="img/fam5.webp" alt="" loading="lazy"></figure>
+      </div>
+      <div class="cat-main" id="catPanel" role="tabpanel" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec calc" id="downtime" aria-labelledby="calcTitle">
+  <div class="wrap calc-grid">
+    <div class="up">
+      <p class="label">Downtime calculator</p>
+      <h2 id="calcTitle" style="margin-top:18px">What does one missing part cost you?</h2>
+      <p class="lede" style="margin-top:18px">Set the sliders to your plant's numbers. The part is rarely the expensive bit.</p>
+      <ul>
+        <li><b>Line down now?</b> Pick "Urgent: our line is down" in the quote form or call the sales line, and we'll call you back first.</li>
+        <li><b>Planning ahead?</b> Send your critical-spares list and get it quoted in one go.</li>
+      </ul>
+      <div class="calc-cta"><a class="btn btn-gold" href="#contact" data-need="Critical spares list">Quote my spares list</a><a class="btn btn-line" href="tel:+639625034631"><svg aria-hidden="true"><use href="#i-phone"/></svg>0962 503 4631</a></div>
+    </div>
+    <div class="calc-box up" id="calc">
+      <div class="field"><label for="cOut"><span>Value of your output per hour</span><output id="cOutV" for="cOut">₱50,000</output></label><input type="range" id="cOut" min="5000" max="500000" step="5000" value="50000"></div>
+      <div class="field"><label for="cHrs"><span>Hours stopped waiting for the part</span><output id="cHrsV" for="cHrs">48 h</output></label><input type="range" id="cHrs" min="1" max="336" step="1" value="48"></div>
+      <div class="field"><label for="cLines"><span>Lines affected</span><output id="cLinesV" for="cLines">1</output></label><input type="range" id="cLines" min="1" max="6" step="1" value="1"></div>
+      <div class="total"><small>Lost output while you wait</small><b id="cTotal">₱2,400,000</b><p>Example figures. Your numbers stay on this page and aren't sent anywhere.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="industries" aria-labelledby="indTitle">
+  <div class="wrap">
+    <div class="head up">
+      <p class="label">Industries</p>
+      <h2 id="indTitle">If it has a process, it has parts to replace.</h2>
+      <p class="lede">Power, food, cement, water, chemicals and more. Tell us your plant and we'll tell you what we can supply.</p>
+    </div>
+    <ul class="ind-grid up" id="ind"></ul>
+    <a class="btn btn-line btn-sm" href="#contact" data-need="" style="margin-top:24px">Quote for my plant <svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  </div>
+</section>
+
+<section class="sec light" id="team" aria-labelledby="teamTitle">
+  <div class="wrap">
+    <div class="head up">
+      <p class="label">Team</p>
+      <h2 id="teamTitle">Engineers answer the phone.</h2>
+      <p class="lede">Every request reaches our sales and application engineers directly. Ask about ranges, materials and fittings, and get a straight answer.</p>
+    </div>
+    <div class="team-grid up">
+      <article class="person"><div class="av" aria-hidden="true">SD</div><div><h3>Sandra Dela Torre</h3><p>Senior Sales &amp; Application Engineer</p></div><div class="links"><a href="tel:+639625034631">0962 503 4631</a><a href="mailto:sandra@arkindustrialsolutions.com">sandra<wbr>@arkindustrialsolutions.com</a><span class="ics"><a class="ic vb" href="viber://chat?number=%2B639625034631" aria-label="Message Sandra on Viber"><svg aria-hidden="true"><use href="#i-viber"/></svg>Viber</a><a class="ic wa" href="https://wa.me/639625034631" target="_blank" rel="noopener" aria-label="Message Sandra on WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a></span></div></article>
+      <article class="person"><div class="av" aria-hidden="true">CA</div><div><h3>Cris Akol</h3><p>Sales &amp; Application Engineer</p></div><div class="links"><a href="tel:+639614838836">+63 961 483 8836</a><a href="mailto:cris.akol@arkindustrialsolutions.com">cris.akol<wbr>@arkindustrialsolutions.com</a><span class="ics"><a class="ic vb" href="viber://chat?number=%2B639614838836" aria-label="Message Cris on Viber"><svg aria-hidden="true"><use href="#i-viber"/></svg>Viber</a><a class="ic wa" href="https://wa.me/639614838836" target="_blank" rel="noopener" aria-label="Message Cris on WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a></span></div></article>
+    </div>
+    <div class="why up">
+      <div><h3>Global supply</h3><p>World brands through our supplier network, and the know-how to pick the right model.</p></div>
+      <div><h3>Start to finish</h3><p>Supply, installation, commissioning and calibration from one team and one quote.</p></div>
+      <div><h3>Right first time</h3><p>We match parts to your datasheet or nameplate before we order.</p></div>
+      <div><h3>In it for years</h3><p>Fair dealing and the same care whether it's one gauge or a full panel.</p></div>
+    </div>
+    <div class="mission up">
+      <div><small>Our mission</small><p>Supply and install quality industrial products that keep our clients' plants running, and earn their repeat business through dependable service.</p></div>
+      <div><small>Our vision</small><p>To be the industrial partner Philippine plants call first, known for getting it right.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="contact" aria-labelledby="contactTitle">
+  <div class="wrap">
+    <div class="head up">
+      <p class="label">Request a quote</p>
+      <h2 id="contactTitle">Tell us what you're replacing.</h2>
+      <p class="lede">Model numbers, quantities and your site location help us price it faster. A rough description works too.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="wiz-col"><div class="wiz" id="wiz">
+        <div class="wiz-top"><span id="wizStep">Step 1 of 3</span><div class="wiz-bar"><i id="wizBar"></i></div><span>About a minute</span></div>
+        <form id="rfq" novalidate>
+          <input type="hidden" id="fNeed" value="">
+          <fieldset class="st" data-st="1">
+            <legend>What do you need?</legend>
+            <div class="opts" role="radiogroup" aria-label="What do you need?" id="opts">
+              <button type="button" class="choice" role="radio" aria-checked="false" data-v="Product supply"><b>Replace a part</b><span>Supply only, delivered to site</span></button>
+              <button type="button" class="choice" role="radio" aria-checked="false" data-v="Supply + installation"><b>Supply and install</b><span>We deliver and our crew fits it</span></button>
+              <button type="button" class="choice" role="radio" aria-checked="false" data-v="Turnkey project"><b>Plan a project</b><span>New line, upgrade or shutdown</span></button>
+              <button type="button" class="choice" role="radio" aria-checked="false" data-v="Critical spares list"><b>Stock up on spares</b><span>Quote a whole spares list</span></button>
+              <button type="button" class="choice" role="radio" aria-checked="false" data-v="Calibration"><b>Calibrate instruments</b><span>Certificates for your audit file</span></button>
+              <button type="button" class="choice" role="radio" aria-checked="false" data-v="Something else"><b>Something else</b><span>Tell us in the next step</span></button>
+            </div>
+          </fieldset>
+          <fieldset class="st" data-st="2" hidden>
+            <legend>Tell us about it</legend>
+            <p class="recap" id="recap"></p>
+            <div class="grid2">
+              <div class="f full"><label for="fMsg">What are you replacing or buying?</label><textarea class="inp" id="fMsg" placeholder="Brand and model, ranges, quantities. A nameplate description works too."></textarea></div>
+              <div class="f"><label for="fWhen">When do you need it?</label>
+                <select class="inp" id="fWhen"><option>Urgent: our line is down</option><option>Within a week</option><option selected>Within a month</option><option>Planning ahead</option></select></div>
+              <div class="f"><label for="fSite">Site location</label><input class="inp" id="fSite" placeholder="City or province" autocomplete="address-level2"></div>
+            </div>
+            <div class="nav-row"><button type="button" class="back" data-go="1">Back</button><button type="button" class="btn btn-dark" data-go="3">Next: contact details <svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+          </fieldset>
+          <fieldset class="st" data-st="3" hidden>
+            <legend>Where should we send the quote?</legend>
+            <div class="grid2">
+              <div class="f"><label for="fName">Full name <i aria-hidden="true">*</i></label><input class="inp" id="fName" autocomplete="name" required></div>
+              <div class="f"><label for="fCo">Company <i aria-hidden="true">*</i></label><input class="inp" id="fCo" autocomplete="organization" required></div>
+              <div class="f"><label for="fEmail">Email <i aria-hidden="true">*</i></label><input class="inp" id="fEmail" type="email" autocomplete="email" required></div>
+              <div class="f"><label for="fPhone">Mobile</label><input class="inp" id="fPhone" type="tel" autocomplete="tel" placeholder="+63"></div>
+              <div class="f full"><span class="lbl" id="fReplyL">Reply by</span>
+                <div class="seg" id="fReply" role="radiogroup" aria-labelledby="fReplyL">
+                  <button type="button" role="radio" aria-checked="true" data-v="Email">Email</button>
+                  <button type="button" role="radio" aria-checked="false" data-v="Phone call">Phone call</button>
+                  <button type="button" role="radio" aria-checked="false" data-v="Viber">Viber</button>
+                </div></div>
+            </div>
+            <div class="nav-row"><button type="button" class="back" data-go="2">Back</button><button class="btn btn-gold" type="submit" id="fSubmit">Send my request</button></div>
+            <p class="recap" style="margin:14px 0 0">Have photos, drawings or a BOQ? Send this, then reply to our email with the files attached.</p>
+          </fieldset>
+          <p class="msg err" id="fErr" role="alert" hidden></p>
+          <p class="msg" id="fDone" role="status" hidden></p>
+        </form>
+      </div>
+      <figure class="wiz-art" aria-hidden="true"><img src="img/products.webp" srcset="img/products-720.webp 720w, img/products.webp 1536w" sizes="(max-width:880px) 100vw, 55vw" decoding="async" alt="" loading="lazy"></figure></div>
+      <aside class="aside" aria-label="Contact details">
+        <div class="call"><a href="tel:+639625034631"><small>Sales line: call, Viber or WhatsApp</small><b>0962 503 4631</b><span>Sandra Dela Torre. Alternate 0928 506 7431</span></a><span class="call-ics"><a class="ic vb" href="viber://chat?number=%2B639625034631" aria-label="Message Sandra on Viber"><svg aria-hidden="true"><use href="#i-viber"/></svg>Viber</a><a class="ic wa" href="https://wa.me/639625034631" target="_blank" rel="noopener" aria-label="Message Sandra on WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a></span></div>
+        <div class="box">
+          <h3>What happens next</h3>
+          <ol><li>An engineer reviews your request.</li><li>We call or message if anything needs checking.</li><li>You get our recommendation and price.</li></ol>
+        </div>
+        <div class="box">
+          <div class="row"><small>Sales email</small><a href="mailto:sales@arkindustrialsolutions.com">sales<wbr>@arkindustrialsolutions.com</a></div>
+          <div class="row"><small>Alternate line</small><a href="tel:+639285067431">0928 506 7431</a></div>
+          <div class="row"><small>Office</small><span>Unit 101, La Bella Lifestyle Building, 120 Purok 133, Barangay Neogan, Tagaytay City, Cavite 2120</span></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div>
+        <a class="brand big" href="#top" style="margin-bottom:16px"><svg aria-hidden="true"><use href="#badge"/></svg><span class="wm-ark">ARK</span><span class="wm-rule" aria-hidden="true"></span><span class="wm-sub">Industrial Solutions<br>Corporation</span></a>
+        <p>Wholesale and retail of engineering machinery, equipment and supplies, with installation, commissioning and calibration. Tagaytay City, Cavite.</p>
+      </div>
+      <div><h3>Services</h3><ul><li><a href="#services">Supply</a></li><li><a href="#services">Installation</a></li><li><a href="#services">Commissioning</a></li><li><a href="#services">Calibration</a></li></ul></div>
+      <div><h3>Contact</h3><ul><li><a href="tel:+639625034631">0962 503 4631</a></li><li><a href="tel:+639285067431">0928 506 7431</a></li><li><a href="mailto:sales@arkindustrialsolutions.com">sales<wbr>@arkindustrialsolutions.com</a></li><li><a href="https://wa.me/639625034631" target="_blank" rel="noopener">WhatsApp</a> and <a href="viber://chat?number=%2B639625034631">Viber</a>: 0962 503 4631</li></ul></div>
+    </div>
+    <svg class="wm" viewBox="0 0 1200 230" aria-hidden="true"><text x="600" y="206" text-anchor="middle" font-family="Ark Wide, Arial Black, sans-serif" font-weight="800" font-size="250" letter-spacing="20" style="font-variation-settings:'wdth' 125" fill="none" stroke="#24364F" stroke-width="1.4">ARK</text></svg>
+    <div class="legal"><span>© <span id="yr">2026</span> Ark Industrial Solutions Corporation</span><span>Brand names and logos belong to their owners.</span></div>
+  </div>
+</footer>
+
+<div class="dock" id="dock">
+  <a class="btn btn-line" href="tel:+639625034631"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+  <a class="btn btn-gold" href="#contact" data-need="">Get a quote</a>
+</div>
+<div class="grain" aria-hidden="true"></div>
+
+<script src="site-config.js"></script>
+<script>
+// Where quote requests go once the site is live (Formspree or FormSubmit address). Empty = not connected yet.
+window.ARK_FORM_ENDPOINT = window.ARK_FORM_ENDPOINT || '';
+(function(){
+  var root=document.documentElement; root.classList.add('js');
+  var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $=function(id){return document.getElementById(id);};
+  $('yr').textContent=new Date().getFullYear();
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+
+
+  // menu
+  var mb=$('menuBtn'),nav=$('nav');
+  mb.addEventListener('click',function(){var o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu';});
+  nav.addEventListener('click',function(e){if(e.target.closest('a')){nav.classList.remove('open');mb.setAttribute('aria-expanded','false');mb.textContent='Menu';}});
+
+  // hero: a power plant drawn as a slowly turning 3D wireframe
+  (function(){
+    var cv=$('scene'),ctx=cv.getContext('2d'),hero=$('hero'),W,H,DPR,S=1,ox=0,oy=0,run=true,t=0,mx=0,my=0,tx=0,ty=0,wide=true;
+    var SEG=[]; // [x1,y1,z1,x2,y2,z2,kind] kind 0=structure 1=grid 2=detail
+    function L(a,b,k){SEG.push([a[0],a[1],a[2],b[0],b[1],b[2],k||0]);}
+    function poly(pts,k,close){for(var i=0;i<pts.length-1;i++)L(pts[i],pts[i+1],k);if(close)L(pts[pts.length-1],pts[0],k);}
+    function circ(x,y,z,r,n){var p=[];for(var i=0;i<n;i++){var a=i/n*Math.PI*2;p.push([x+r*Math.cos(a),y,z+r*Math.sin(a)]);}return p;}
+    // ground grid
+    for(var gx=-6;gx<=6;gx+=.6)L([gx,0,-3.2],[gx,0,3.2],1);
+    for(var gz=-3.2;gz<=3.21;gz+=.6)L([-6,0,gz],[6,0,gz],1);
+    // cooling towers: hyperboloids drawn by their two families of straight rulings
+    function tower(x,z,h,rb,rt,n){
+      var tw=1.05;for(var i=0;i<n;i++){var a=i/n*Math.PI*2;
+        L([x+rb*Math.cos(a),0,z+rb*Math.sin(a)],[x+rt*Math.cos(a+tw),h,z+rt*Math.sin(a+tw)]);
+        L([x+rb*Math.cos(a),0,z+rb*Math.sin(a)],[x+rt*Math.cos(a-tw),h,z+rt*Math.sin(a-tw)],2);}
+      poly(circ(x,0,z,rb,48),0,true);poly(circ(x,h,z,rt,48),0,true);poly(circ(x,h-.05,z,rt*1.0,48),2,true);
+      TOPS.push([x,h,z,rt]);
+    }
+    var TOPS=[];
+    tower(2.6,-1.2,3.1,1.05,.66,26);
+    tower(4.4,.2,2.7,.92,.58,22);
+    // chimney stack with bands
+    (function(x,z,h,r){var n=14;for(var i=0;i<n;i++){var a=i/n*Math.PI*2;L([x+r*1.25*Math.cos(a),0,z+r*1.25*Math.sin(a)],[x+r*Math.cos(a),h,z+r*Math.sin(a)]);}
+      for(var y=0;y<=h;y+=h/9){var rr=r*1.25-(r*.25)*(y/h);poly(circ(x,y,z,rr,24),y>h*.8?0:2,true);}TOPS.push([x,h,z,r,1]);})(.6,-1.9,4.4,.2);
+    // turbine hall with a sawtooth roof
+    (function(x0,x1,z0,z1,h){var c=[[x0,0,z0],[x1,0,z0],[x1,0,z1],[x0,0,z1]];poly(c,0,true);
+      var top=c.map(function(p){return [p[0],h,p[2]];});poly(top,0,true);c.forEach(function(p,i){L(p,top[i]);});
+      var n=6,dx=(x1-x0)/n;for(var i=0;i<n;i++){var xa=x0+i*dx,xb=xa+dx;L([xa,h,z0],[xa,h+.42,z0]);L([xa,h+.42,z0],[xb,h,z0]);L([xa,h,z1],[xa,h+.42,z1],2);L([xa,h+.42,z1],[xb,h,z1],2);L([xa,h+.42,z0],[xa,h+.42,z1],2);}
+      for(var w=0;w<10;w++){var xw=x0+.15+w*(x1-x0-.3)/9;L([xw,.35,z1],[xw,h-.25,z1],2);}
+      L([x0,h*.55,z1],[x1,h*.55,z1],2);})(-2.2,.2,-1.1,.9,1.35);
+    // boiler house, taller block
+    (function(x0,x1,z0,z1,h){var c=[[x0,0,z0],[x1,0,z0],[x1,0,z1],[x0,0,z1]];poly(c,0,true);var top=c.map(function(p){return [p[0],h,p[2]];});poly(top,0,true);c.forEach(function(p,i){L(p,top[i]);});
+      for(var y=.4;y<h;y+=.4)L([x0,y,z1],[x1,y,z1],2);})(.35,1.45,-1.0,.6,2.3);
+    // storage tanks with domed roofs
+    function tank(x,z,r,h){var n=16;for(var i=0;i<n;i++){var a=i/n*Math.PI*2;L([x+r*Math.cos(a),0,z+r*Math.sin(a)],[x+r*Math.cos(a),h,z+r*Math.sin(a)],i%2?2:0);}
+      poly(circ(x,0,z,r,32),0,true);poly(circ(x,h,z,r,32),0,true);poly(circ(x,h*.5,z,r,32),2,true);
+      for(var k=0;k<4;k++){var a=k/4*Math.PI,pts=[];for(var j=0;j<=12;j++){var b=j/12*Math.PI;pts.push([x+r*Math.cos(b)*Math.cos(a),h+r*.35*Math.sin(b),z+r*Math.cos(b)*Math.sin(a)]);}poly(pts,2);}}
+    tank(-4.3,-1.3,.62,1.0);tank(-4.3,.4,.62,1.0);tank(-3.0,1.7,.45,.8);
+    // pipe rack from the tanks into the hall
+    var PIPE=[[-3.6,.62,-.45],[-2.9,.62,-.45],[-2.2,.62,-.45]];
+    for(var px=-3.65;px<=-2.2;px+=.36){L([px,0,-.62],[px,.75,-.62],0);L([px,0,-.28],[px,.75,-.28],0);L([px,.75,-.62],[px,.75,-.28],2);}
+    [.55,.66].forEach(function(y,i){poly([[-3.75,y,-.45+i*.1],[-2.2,y,-.45+i*.1]],0);});
+    poly([[-3.7,.66,-.35],[-3.7,.66,.4],[-3.75,.6,.4]],2);
+    // flow pulse along the pipe rack, then up into the hall
+    var ROUTE=[[-3.75,.55,-.45],[-2.2,.55,-.45],[-1.4,.55,-.45],[-1.4,1.35,-.45]];
+    function routeAt(f){var d=[],tot=0;for(var i=0;i<ROUTE.length-1;i++){var a=ROUTE[i],b=ROUTE[i+1],l=Math.hypot(b[0]-a[0],b[1]-a[1],b[2]-a[2]);d.push(l);tot+=l;}var s=f*tot;for(i=0;i<d.length;i++){if(s<=d[i]){var a=ROUTE[i],b=ROUTE[i+1],k=s/d[i];return [a[0]+(b[0]-a[0])*k,a[1]+(b[1]-a[1])*k,a[2]+(b[2]-a[2])*k];}s-=d[i];}return ROUTE[ROUTE.length-1];}
+    // steam: drifting points above the towers and stack
+    var STEAM=[];TOPS.forEach(function(tp){for(var i=0;i<(tp[4]?14:34);i++)STEAM.push({o:tp,ph:Math.random(),a:Math.random()*Math.PI*2,r:Math.random()});});
+    var CY=1.5; // look at the middle of the plant
+    function proj(x,y,z,ry,rx){var c=Math.cos(ry),s=Math.sin(ry);var x1=x*c-z*s,z1=x*s+z*c;y-=CY;c=Math.cos(rx);s=Math.sin(rx);var y1=y*c-z1*s,z2=y*s+z1*c;var f=16/(16+z2);return [ox+x1*S*f,oy-y1*S*f,z2];}
+    var YAW=-.62,PITCH=.36;
+    function fit(){ // scale the plant to the free area beside the text
+      var col=hero.querySelector('.hero-in>div'),cr=col?col.getBoundingClientRect().right-hero.getBoundingClientRect().left:0,bx=Math.max(W*.43,cr+24);var box=W>=900?{x:bx,y:H*.03,w:W-bx-8,h:H*.88}:{x:8,y:20,w:W-16,h:Math.min(W*.8,520)-20};
+      S=1;ox=0;oy=0;var mnx=1e9,mxx=-1e9,mny=1e9,mxy=-1e9;
+      SEG.forEach(function(g){if(g[6]===1)return;[[g[0],g[1],g[2]],[g[3],g[4],g[5]]].forEach(function(p){var q=proj(p[0],p[1],p[2],YAW,PITCH);mnx=Math.min(mnx,q[0]);mxx=Math.max(mxx,q[0]);mny=Math.min(mny,q[1]);mxy=Math.max(mxy,q[1]);});});
+      S=Math.min(box.w/(mxx-mnx),box.h/(mxy-mny+1.4))*.94;ox=box.x+box.w/2-(mnx+mxx)/2*S;oy=box.y+box.h/2-(mny+mxy)/2*S+S*.35;
+    }
+    var SLOW=innerWidth<900,last=0,ready=false;function size(){SLOW=innerWidth<900;DPR=Math.min(window.devicePixelRatio||1,SLOW?1.5:2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*DPR;cv.height=H*DPR;ctx.setTransform(DPR,0,0,DPR,0,0);fit();}
+    var B=[[],[],[],[],[],[]];
+    function frame(now){
+      if(now&&SLOW&&now-last<31){if(run&&!RM)requestAnimationFrame(frame);return;}var dt=now&&last?Math.min(.05,(now-last)/1000):.016;if(now)last=now;
+      tx+=(mx-tx)*.04;ty+=(my-ty)*.04;
+      var ry=YAW+Math.sin(t*.12)*.16+tx*.35,rx=PITCH+ty*.12;
+      ctx.clearRect(0,0,W,H);
+      for(var b=0;b<6;b++)B[b].length=0;
+      for(var i=0;i<SEG.length;i++){var g=SEG[i],p=proj(g[0],g[1],g[2],ry,rx),q=proj(g[3],g[4],g[5],ry,rx),z=(p[2]+q[2])/2;
+        var near=z<-1.2?2:z<1.2?1:0;B[g[6]===1?3+(near>0?1:0):g[6]===2?(near>1?1:0):near].push(p[0],p[1],q[0],q[1]);}
+      var st=[['rgba(214,168,79,.28)',.8],['rgba(214,168,79,.5)',.9],['rgba(214,168,79,.85)',1.1],['rgba(169,180,194,.06)',.7],['rgba(169,180,194,.12)',.7]];
+      // draw order: grid, then far to near structure
+      [3,4,0,1,2].forEach(function(k){var a=B[k];if(!a.length)return;ctx.beginPath();for(var n=0;n<a.length;n+=4){ctx.moveTo(a[n],a[n+1]);ctx.lineTo(a[n+2],a[n+3]);}ctx.strokeStyle=st[k][0];ctx.lineWidth=st[k][1];ctx.stroke();});
+      // steam
+      STEAM.forEach(function(s){var life=(s.ph+t*(s.o[4]?.05:.035))%1,o=s.o,rr=o[3]*(.5+life*1.6)*s.r,y=o[1]+life*(o[4]?1.6:2.2),x=o[0]+Math.cos(s.a)*rr+life*life*1.2,z=o[2]+Math.sin(s.a)*rr;var p=proj(x,y,z,ry,rx);var al=(1-life)*Math.min(1,life*6)*.5;ctx.fillStyle='rgba(232,236,241,'+al.toFixed(3)+')';ctx.beginPath();ctx.arc(p[0],p[1],(.8+life*2.2)*S/60,0,6.283);ctx.fill();});
+      // flow pulse
+      for(var k=0;k<3;k++){var f=((t*.09)+k/3)%1,p=proj.apply(null,routeAt(f).concat([ry,rx]));var gr=ctx.createRadialGradient(p[0],p[1],0,p[0],p[1],S/9);gr.addColorStop(0,'rgba(230,191,114,.95)');gr.addColorStop(1,'rgba(230,191,114,0)');ctx.fillStyle=gr;ctx.beginPath();ctx.arc(p[0],p[1],S/9,0,6.283);ctx.fill();}
+      if(run&&!RM&&ready){t+=dt;requestAnimationFrame(frame);}
+    }
+    size();frame();
+    function go(){ready=true;if(run&&!RM)requestAnimationFrame(frame);}
+    if(document.readyState==='complete')setTimeout(go,400);else addEventListener('load',function(){setTimeout(go,400);});
+    addEventListener('resize',function(){size();if(!run||RM||!ready)frame();});
+    hero.addEventListener('pointermove',function(e){var b=hero.getBoundingClientRect();mx=(e.clientX-b.left)/b.width-.5;my=(e.clientY-b.top)/b.height-.5;});
+    if('IntersectionObserver' in window&&!RM){new IntersectionObserver(function(es){var v=es[0].isIntersecting&&!document.hidden;if(v&&!run&&ready){run=true;requestAnimationFrame(frame);}run=v;}).observe(hero);}
+    document.addEventListener('visibilitychange',function(){if(document.hidden)run=false;else if(!RM&&!run&&ready){run=true;requestAnimationFrame(frame);}});
+  })();
+
+  // packages: a small shipping crate turning in 3D beside the heading
+  (function(){
+    var cv=$('crate');if(!cv)return;var ctx=cv.getContext('2d'),W,H,DPR,t=0,run=true,E=[];
+    function L(a,b,k){E.push([a,b,k||0]);}
+    var s=1,c=[[-s,-s,-s],[s,-s,-s],[s,s,-s],[-s,s,-s],[-s,-s,s],[s,-s,s],[s,s,s],[-s,s,s]];
+    [[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]].forEach(function(e){L(c[e[0]],c[e[1]]);});
+    function face(o,u,v){ // planks and a cross brace on one face
+      for(var k=1;k<4;k++){var f=-1+k*.5;L([o[0]+u[0]*-1+v[0]*f,o[1]+u[1]*-1+v[1]*f,o[2]+u[2]*-1+v[2]*f],[o[0]+u[0]+v[0]*f,o[1]+u[1]+v[1]*f,o[2]+u[2]+v[2]*f],1);}
+      L([o[0]-u[0]-v[0],o[1]-u[1]-v[1],o[2]-u[2]-v[2]],[o[0]+u[0]+v[0],o[1]+u[1]+v[1],o[2]+u[2]+v[2]],2);
+      var m=.86;[[-1,-1,1,-1],[-1,1,1,1]].forEach(function(r){L([o[0]+u[0]*r[0]*m+v[0]*r[1]*m,o[1]+u[1]*r[0]*m+v[1]*r[1]*m,o[2]+u[2]*r[0]*m+v[2]*r[1]*m],[o[0]+u[0]*r[2]*m+v[0]*r[3]*m,o[1]+u[1]*r[2]*m+v[1]*r[3]*m,o[2]+u[2]*r[2]*m+v[2]*r[3]*m],2);});}
+    face([0,0,-s],[1,0,0],[0,1,0]);face([0,0,s],[1,0,0],[0,1,0]);face([-s,0,0],[0,0,1],[0,1,0]);face([s,0,0],[0,0,1],[0,1,0]);face([0,s,0],[1,0,0],[0,0,1]);
+    function size(){DPR=Math.min(window.devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*DPR;cv.height=H*DPR;ctx.setTransform(DPR,0,0,DPR,0,0);}
+    function P(p,ry,rx,S,cx,cy){var x=p[0],y=p[1],z=p[2],co=Math.cos(ry),si=Math.sin(ry),x1=x*co+z*si,z1=-x*si+z*co;co=Math.cos(rx);si=Math.sin(rx);var y1=y*co-z1*si,z2=y*si+z1*co,f=5/(5+z2);return [cx+x1*S*f,cy-y1*S*f,z2];}
+    function frame(){
+      ctx.clearRect(0,0,W,H);var S=Math.min(W,H)*.24,cx=W/2,cy=H/2-S*.08+Math.sin(t*1.2)*S*.06,ry=t*.5,rx=-.42;
+      var sh=ctx.createRadialGradient(cx,H*.86,0,cx,H*.86,S*1.5);sh.addColorStop(0,'rgba(214,168,79,.18)');sh.addColorStop(1,'rgba(214,168,79,0)');ctx.fillStyle=sh;ctx.fillRect(0,0,W,H);
+      var B=[[],[],[]];E.forEach(function(e){var a=P(e[0],ry,rx,S,cx,cy),b=P(e[1],ry,rx,S,cx,cy),z=(a[2]+b[2])/2,k=e[2]===0?(z<0?2:1):(z<0?1:0);B[k].push(a,b);});
+      [['rgba(214,168,79,.18)',.8],['rgba(214,168,79,.45)',1],['rgba(230,191,114,.95)',1.4]].forEach(function(st,k){ctx.beginPath();for(var n=0;n<B[k].length;n+=2){ctx.moveTo(B[k][n][0],B[k][n][1]);ctx.lineTo(B[k][n+1][0],B[k][n+1][1]);}ctx.strokeStyle=st[0];ctx.lineWidth=st[1];ctx.stroke();});
+      if(run&&!RM){t+=.016;requestAnimationFrame(frame);}
+    }
+    size();frame();addEventListener('resize',function(){size();if(!run||RM)frame();});
+    if('IntersectionObserver' in window&&!RM){new IntersectionObserver(function(es){var v=es[0].isIntersecting&&!document.hidden;if(v&&!run){run=true;requestAnimationFrame(frame);}run=v;}).observe(cv);}
+  })();
+
+  // stacking cards: earlier cards ease back as the next one slides over
+  (function(){
+    var cards=[].slice.call(document.querySelectorAll('.card')),wide=matchMedia('(min-width:881px)'),tick=false;
+    function upd(){tick=false;if(!wide.matches||RM){cards.forEach(function(c){c.style.transform='';c.style.filter='';});return;}
+      cards.forEach(function(c,i){var n=cards[i+1];if(!n){c.style.transform='';return;}var a=c.getBoundingClientRect(),b=n.getBoundingClientRect();var p=Math.min(1,Math.max(0,1-(b.top-a.top)/a.height));c.style.transform='scale('+(1-p*.05)+')';c.style.filter='brightness('+(1-p*.35)+')';});}
+    addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd);}},{passive:true});addEventListener('resize',upd);upd();
+  })();
+
+  // reveals and phone dock
+  if('IntersectionObserver' in window){
+    var ups=[].slice.call(document.querySelectorAll('.up'));
+    var rv=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.remove('pre');rv.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+    ups.forEach(function(el){if(el.getBoundingClientRect().top>innerHeight&&!RM){el.classList.add('pre');rv.observe(el);}});
+  }
+
+  // brand belt: duplicate for a seamless loop
+  var belt=$('belt'); belt.innerHTML+=belt.innerHTML.replace(/<li>/g,'<li aria-hidden="true">').replace(/alt="[^"]*"/g,'alt=""');
+
+  // industries
+  var IND=['Power generation','Ethanol & biofuels','Cement','Food & beverage','Water & wastewater','Pulp & paper','Chemicals','Petrochemicals','Metal finishing','Pharmaceuticals','Steel','Cold chain & storage','Warehousing & logistics','Cosmetics & personal care','Aquaculture & fisheries','Agro-processing','Confectionery & packaging','Rubber & plastics','Biotech & life sciences','Mining & minerals','Marine & shipbuilding','Aerospace & defense'];
+  $('ind').innerHTML=IND.map(function(t,i){return '<li>'+esc(t)+'</li>';}).join('');
+
+  // catalog
+  var CAT=[{"name": "Process & field instruments", "intro": "Flow, pressure, temperature, level and analytical instruments, plus the valves that act on their readings.", "groups": [{"title": "Flow", "items": ["Electromagnetic flowmeter", "Coriolis mass flowmeter", "Ultrasonic flowmeter", "Vortex flowmeter", "Turbine flowmeter", "Positive-displacement flowmeter", "Thermal mass flowmeter", "Variable-area flowmeter (rotameter)", "Differential-pressure flowmeter", "Orifice plate", "Flow indicator", "Flow transmitter", "Totalizer and batch controller"]}, {"title": "Pressure", "items": ["Pressure gauge", "Vacuum gauge", "Compound gauge", "Differential-pressure gauge", "Pressure transmitter", "Differential-pressure transmitter", "Absolute-pressure transmitter", "Pressure switch", "Vacuum switch", "Pressure indicator"]}, {"title": "Temperature", "items": ["Thermocouple", "RTD (resistance temperature detector)", "Thermistor", "Temperature transmitter", "Temperature switch", "Bimetallic thermometer", "Filled-system thermometer", "Infrared thermometer", "Thermal imaging camera", "Temperature gauge", "Temperature indicator", "Temperature controller", "Temperature data logger", "Thermowell"]}, {"title": "Level", "items": ["Radar level transmitter", "Guided-wave radar level transmitter", "Ultrasonic level transmitter", "Differential-pressure level transmitter", "Hydrostatic level transmitter", "Capacitance level transmitter", "Magnetostrictive level transmitter", "Float-type level transmitter", "Magnetic level gauge", "Sight-glass level indicator", "Level switch", "Float switch"]}, {"title": "Analytical", "items": ["pH analyzer", "ORP analyzer", "Conductivity analyzer", "Resistivity analyzer", "Dissolved-oxygen analyzer", "Turbidity analyzer", "Chlorine analyzer", "TDS meter", "Salinity meter", "Moisture analyzer", "Density meter", "Refractometer", "Viscosity meter", "Gas analyzer", "Oxygen analyzer", "Carbon dioxide analyzer", "Oil-in-water analyzer", "Particle counter", "Chromatograph", "Spectrophotometer"]}, {"title": "Control valves & final elements", "items": ["Globe control valve", "Ball control valve", "Butterfly control valve", "Diaphragm control valve", "Angle control valve", "Pressure-reducing valve", "Back-pressure regulator", "Solenoid valve", "Pneumatic actuator", "Electric actuator", "Hydraulic actuator", "Valve positioner", "Electro-pneumatic positioner", "Variable-frequency drive"]}]}, {"name": "Automation & control", "intro": "Controllers, recorders and the systems that tie a plant together.", "groups": [{"title": "Controllers & indicators", "items": ["PID controller", "Temperature controller", "Pressure controller", "Flow controller", "Level controller", "Ratio controller", "Batch controller", "Paperless recorder", "Chart recorder", "Data logger", "Signal isolator", "Signal converter", "Loop-powered indicator", "Alarm annunciator", "Totalizer"]}, {"title": "Automation systems", "items": ["PLC (programmable logic controller)", "DCS (distributed control system)", "SCADA", "HMI (human-machine interface)", "RTU (remote terminal unit)", "Input/output modules"]}]}, {"name": "Electrical", "intro": "Power distribution, protection and drives, from a single relay to a full panel.", "groups": [{"title": "Distribution & protection", "items": ["Electrical components", "Power monitoring devices", "Protection equipment", "Switchgear", "Distribution panels", "Circuit breakers", "Contactors and relays", "Overload protection"]}, {"title": "Power & motors", "items": ["Industrial motors", "Power converters", "Transformers", "Power supplies", "UPS systems", "Generator sets"]}]}, {"name": "Mechanical", "intro": "Rotating equipment, compressor spares and the parts maintenance runs through every week.", "groups": [{"title": "Equipment", "items": ["Pumps and motors", "Industrial valves, actuators and positioners", "Air dryers, filters and receivers", "Ammonia compressors", "Heat exchangers", "Industrial heaters (tubular, cartridge, immersion)"]}, {"title": "Spares & components", "items": ["Compressor spare parts", "Ammonia compressor spares", "Couplings, shafts and bearings", "Belts, chains, pulleys and sprockets", "Fabricated mechanical parts", "Machine components and maintenance spares"]}]}, {"name": "Calibrators", "intro": "Reference equipment for teams that calibrate in-house.", "groups": [{"title": "Temperature", "items": ["Dry-block temperature calibrator", "Liquid and calibration baths", "Thermocouple and RTD simulator", "Reference thermometer"]}, {"title": "Pressure", "items": ["Pressure calibrator", "Digital test gauge", "Pneumatic and hydraulic pressure pumps", "Deadweight tester", "Pressure standard"]}, {"title": "Electrical & process", "items": ["Multifunction process calibrator", "Current and voltage loop calibrator", "Electrical multifunction calibrator", "Documenting calibrator", "Process signal analyzer", "HART and field communicator"]}]}, {"name": "Laboratory equipment", "intro": "Bench equipment and consumables for QC and process labs.", "groups": [{"title": "Weighing & measuring", "items": ["Analytical balance", "Precision and top-loading balance", "Moisture analyzer", "Spectrophotometer and colorimeter", "pH, conductivity, TDS and DO meters", "Turbidity meter", "Multiparameter water analyzer", "Microscope"]}, {"title": "Heating, cooling & mixing", "items": ["Autoclave and sterilizer", "Incubator and environmental chamber", "Drying and vacuum oven", "Muffle furnace", "Lab refrigerator and freezer", "Water and heating bath", "Hot plate and magnetic stirrer", "Orbital and reciprocating shaker", "Centrifuge"]}, {"title": "Handling & lab setup", "items": ["Micropipette and electronic pipettor", "Digital burette and bottle-top dispenser", "Lab mill, grinder and sieve shaker", "Vacuum pump, desiccator and filtration", "Fume hood and biosafety cabinet", "Lab water purification system", "Glassware and consumables"]}]}];
+  var tabs=$('tabs'),panel=$('catPanel'),q=$('q'),ci=0,total=0;
+  CAT.forEach(function(c){c.n=0;c.groups.forEach(function(g){c.n+=g.items.length;});total+=c.n;});
+  q.placeholder='Search '+total+' products'; $('factCount').textContent=total;
+  function hl(s,t){var e=esc(s);if(!t)return e;var i=s.toLowerCase().indexOf(t);if(i<0)return e;return esc(s.slice(0,i))+'<mark>'+esc(s.slice(i,i+t.length))+'</mark>'+esc(s.slice(i+t.length));}
+  CAT.forEach(function(c,i){var b=document.createElement('button');b.type='button';b.className='tab';b.setAttribute('role','tab');b.id='tab'+i;b.setAttribute('aria-controls','catPanel');b.innerHTML=esc(c.name)+'<span>'+c.n+'</span>';b.addEventListener('click',function(){ci=i;q.value='';render();});tabs.appendChild(b);});
+  var foot='<div class="cat-foot"><p>Not on the list? We source beyond it. Send a part number or a nameplate photo.</p><a class="btn btn-dark btn-sm" href="#contact" data-need="Product supply">Ask for a part</a></div>';
+  function groupsHTML(groups,t){return '<div class="groups">'+groups.map(function(g){var cut=(!t&&g.items.length>8)?6:g.items.length;return '<div class="group"><h4>'+esc(g.title)+'</h4><ul>'+g.items.map(function(it,i){return '<li'+(i>=cut?' hidden':'')+'>'+hl(it,t)+'</li>';}).join('')+'</ul>'+(cut<g.items.length?'<button type="button" class="more">Show '+(g.items.length-cut)+' more</button>':'')+'</div>';}).join('')+'</div>';}
+  panel.addEventListener('click',function(e){var b=e.target.closest('.more');if(!b)return;[].forEach.call(b.previousElementSibling.children,function(li){li.hidden=false;});b.remove();});
+  function render(){
+    var t=q.value.trim().toLowerCase();
+    [].forEach.call(tabs.children,function(b,i){var on=!t&&i===ci;b.setAttribute('aria-selected',on?'true':'false');b.tabIndex=on?0:-1;});
+    [].forEach.call(document.querySelectorAll('#famArt img'),function(im,k){im.classList.toggle('on',k===ci);});
+    if(!t){var c=CAT[ci];panel.setAttribute('aria-labelledby','tab'+ci);panel.innerHTML='<h3>'+esc(c.name)+'</h3><p class="cat-intro">'+esc(c.intro)+'</p>'+groupsHTML(c.groups,'')+foot;return;}
+    panel.removeAttribute('aria-labelledby');var hits=[],n=0;
+    CAT.forEach(function(c){c.groups.forEach(function(g){var m=g.items.filter(function(it){return it.toLowerCase().indexOf(t)>-1;});if(m.length){n+=m.length;hits.push({title:c.name+': '+g.title,items:m});}});});
+    panel.innerHTML='<h3>'+n+' match'+(n===1?'':'es')+'</h3>'+(n?groupsHTML(hits,t):'<p class="empty">Nothing in our list matches “'+esc(q.value.trim())+'” yet. We can still source it: send the part number or a nameplate photo.</p>')+foot;
+  }
+  q.addEventListener('input',render);
+  tabs.addEventListener('keydown',function(e){var k=e.key;if(['ArrowRight','ArrowLeft','ArrowDown','ArrowUp'].indexOf(k)<0)return;e.preventDefault();ci=(ci+((k==='ArrowRight'||k==='ArrowDown')?1:-1)+CAT.length)%CAT.length;q.value='';render();tabs.children[ci].focus();});
+  render();
+
+  // downtime calculator
+  var peso=function(n){return '₱'+Math.round(n).toLocaleString('en-PH');};
+  function calc(){var o=+$('cOut').value,h=+$('cHrs').value,l=+$('cLines').value;$('cOutV').textContent=peso(o);$('cHrsV').textContent=h<48?h+' h':h+' h ('+Math.round(h/24*10)/10+' days)';$('cLinesV').textContent=l;$('cTotal').textContent=peso(o*h*l);}
+  ['cOut','cHrs','cLines'].forEach(function(id){$(id).addEventListener('input',calc);});calc();
+
+// three-step quote: every "quote" link in the page feeds into it
+  var need=$('fNeed'),opts=$('opts'),stp=1,steps=[].slice.call(document.querySelectorAll('.st'));
+  function go(n,focus){stp=n;steps.forEach(function(f){f.hidden=+f.dataset.st!==n;});$('wizStep').textContent='Step '+n+' of 3';$('wizBar').style.width=(n*33.34)+'%';
+    $('fErr').hidden=true;if(n===2)$('recap').innerHTML='You chose <b>'+esc(need.value||'Something else')+'</b>. <a href="#contact" data-go="1">Change</a>';
+    if(focus){var el=n===1?opts.querySelector('[aria-checked="true"]')||opts.children[0]:n===2?$('fMsg'):$('fName');setTimeout(function(){el.focus({preventScroll:true});},350);}}
+  function choose(v){need.value=v;[].forEach.call(opts.children,function(b){b.setAttribute('aria-checked',b.dataset.v===v?'true':'false');});}
+  [].forEach.call(opts.children,function(b){b.addEventListener('click',function(){choose(b.dataset.v);go(2,true);});});
+  document.addEventListener('click',function(e){
+    var g=e.target.closest('[data-go]');if(g){e.preventDefault();var n=+g.dataset.go;if(n===3&&!$('fMsg').value.trim()&&need.value!=='Something else'){$('fMsg').setAttribute('aria-invalid','false');}go(n,true);return;}
+    var a=e.target.closest('[data-need]');if(a){var v=a.getAttribute('data-need');if(v){choose(v);go(2,true);}else go(need.value?2:1,true);}
+  });
+  var seg=$('fReply');
+  function pick(btn){[].forEach.call(seg.children,function(b){b.setAttribute('aria-checked',b===btn?'true':'false');b.tabIndex=b===btn?0:-1;});}
+  [].forEach.call(seg.children,function(b,i){b.tabIndex=i?-1:0;b.addEventListener('click',function(){pick(b);});});
+  seg.addEventListener('keydown',function(e){var k=e.key;if(k!=='ArrowRight'&&k!=='ArrowLeft')return;e.preventDefault();var l=[].slice.call(seg.children),i=l.indexOf(document.activeElement),j=(i+(k==='ArrowRight'?1:-1)+l.length)%l.length;pick(l[j]);l[j].focus();});
+  var form=$('rfq'),err=$('fErr'),done=$('fDone'),sub=$('fSubmit');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();err.hidden=true;done.hidden=true;var bad=[];
+    [['fName','your name'],['fCo','your company'],['fEmail','your email']].forEach(function(p){var el=$(p[0]);var v=el.value.trim();var ok=v!==''&&(p[0]!=='fEmail'||/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v));el.setAttribute('aria-invalid',ok?'false':'true');if(!ok)bad.push(p[1]);});
+    if(bad.length){err.textContent='Please add '+bad.join(', ').replace(/, ([^,]*)$/,' and $1')+'.';err.hidden=false;var f=form.querySelector('[aria-invalid="true"]');if(f)f.focus();return;}
+    var reply=seg.querySelector('[aria-checked="true"]').getAttribute('data-v'),when=$('fWhen').value,urg=when.indexOf('Urgent')===0;
+    var data={need:need.value||'Something else',details:$('fMsg').value.trim(),when:when,site:$('fSite').value.trim(),name:$('fName').value.trim(),company:$('fCo').value.trim(),email:$('fEmail').value.trim(),phone:$('fPhone').value.trim(),reply_by:reply,_subject:(urg?'URGENT ':'')+'Quote request: '+(need.value||'Something else')+' ('+$('fCo').value.trim()+')'};
+    if(!window.ARK_FORM_ENDPOINT){done.className='msg note';done.textContent='This form is not connected to an inbox yet, so nothing was sent. Please call 0962 503 4631 or email sales@arkindustrialsolutions.com.';done.hidden=false;return;}
+    sub.disabled=true;sub.textContent='Sending…';
+    fetch(window.ARK_FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
+      .then(function(r){return r.json().catch(function(){return {};}).then(function(j){if(!r.ok||String(j.success)==='false')throw 0;return j;});}).then(function(){form.reset();choose('');pick(seg.children[0]);go(1);done.className='msg ok';done.textContent='Request sent. An engineer will get back to you by '+reply.toLowerCase()+(urg?', starting with a call because your line is down.':'.');done.hidden=false;})
+      .catch(function(){err.textContent='Your request didn\'t go through. Check your connection and try again, or call 0962 503 4631.';err.hidden=false;})
+      .then(function(){sub.disabled=false;sub.textContent='Send my request';});
+  });
+  // dock: shows after the hero, steps aside at the quote form
+  (function(){var dock=$('dock'),past=false,atForm=false;function u(){dock.classList.toggle('show',past&&!atForm);}
+    if('IntersectionObserver' in window){new IntersectionObserver(function(es){past=!es[0].isIntersecting;u();}).observe($('hero'));new IntersectionObserver(function(es){atForm=es[0].isIntersecting;u();},{threshold:.15}).observe($('contact'));}})();
+})();
+</script>
+
+</body>
+</html>
