@@ -160,6 +160,23 @@ img{max-width:100%;display:block}
   .hero::after{background:linear-gradient(0deg,rgba(8,17,30,.96) 42%,rgba(8,17,30,0) 72%)}
 }
 @media (max-width:480px){.hero-cta .btn{width:100%}}
+.chat .chat-m,.chat .ic.tel{display:none}
+.ic.tel svg{color:var(--gold)}
+@media (max-width:560px){
+  .hero-cta{flex-direction:column;align-items:stretch;gap:0}
+  .hero-cta .btn{width:100%}
+  .hero-call{display:none}
+  .chat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 8px;margin-top:16px}
+  .chat .chat-l{display:none}
+  .chat .chat-m{display:block;grid-column:1/-1;text-align:center;font-size:13.5px;color:var(--fg-3)}
+  .chat .chat-m b{color:var(--fg);font-weight:500;font-variant-numeric:tabular-nums}
+  .chat .ic,.chat .ic.tel{display:flex;justify-content:center;gap:7px;min-height:46px;padding:0 6px;font-size:14px}
+  .quick div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .quick .chip{justify-content:center;padding:0 10px;min-height:46px}
+  .quick .chip:last-child{grid-column:1/-1}
+}
+@media (max-width:560px){.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}}
+@media (max-width:380px){.quick div{grid-template-columns:minmax(0,1fr)}.chat .ic,.chat .ic.tel{gap:5px;font-size:13.5px;padding:0 4px}.chat .ic svg{width:17px;height:17px}}
 
 /* brands */
 .brands{padding-block:44px}
@@ -447,7 +464,8 @@ textarea.inp{min-height:104px;resize:vertical}
         <a class="hero-call" href="tel:+639625034631">or call <b>0962 503 4631</b></a>
       </div>
       <div class="chat rise d3">
-        <span>Or message Sandra on</span>
+        <span class="chat-l">Or message Sandra on</span><span class="chat-m">Talk to Sandra directly: <b>0962 503 4631</b></span>
+        <a class="ic tel" href="tel:+639625034631" aria-label="Call Sandra, 0962 503 4631"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
         <a class="ic vb" href="viber://chat?number=%2B639625034631" aria-label="Message Sandra on Viber, 0962 503 4631"><svg aria-hidden="true"><use href="#i-viber"/></svg>Viber</a>
         <a class="ic wa" href="https://wa.me/639625034631" target="_blank" rel="noopener" aria-label="Message Sandra on WhatsApp, 0962 503 4631"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
       </div>
