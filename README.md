@@ -7,7 +7,7 @@ Live at https://arkindustrialsolutions.com/. Hosted on GitHub Pages; the domain'
 |---|---|
 | `index.html` | The whole site (one page) |
 | `site-config.js` | Where the quote form sends requests |
-| `img/` | Photos and partner-brand logos |
+| `img/` | Photos and brand logos |
 | `fonts/` | The two website fonts (Geist and the wide ARK lettering) |
 | `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `site.webmanifest` | Browser-tab and home-screen icons |
 | `og-image.jpg` | The picture shown when the link is shared on Facebook, Viber, WhatsApp |

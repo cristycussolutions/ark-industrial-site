@@ -1,24 +1,40 @@
 # Ark Industrial Solutions Corporation
 
-> Industrial supply and installation company in Tagaytay City, Cavite, Philippines. Supplies process instruments, automation, electrical and mechanical parts, calibrators and laboratory equipment from leading brands, and installs, commissions and calibrates them at client plants.
+> Engineering & Industrial Solutions. Precision in supply. Confidence in operation.
+> Ark Industrial Solutions Corporation supplies process instrumentation, electrical and process control products, industrial equipment, and scientific and laboratory equipment to industrial plants, manufacturers, and engineering companies in the Philippines.
 
-## Services
-- Supply: instruments, valves and actuators, automation, electrical and drives, mechanical equipment and spares, calibrators, laboratory equipment. Parts matched to a datasheet or nameplate photo.
-- Installation: mounting, fitting, cabling and termination, site survey.
-- Commissioning: loop checks, start-up with operators, handover.
-- Calibration: temperature and humidity, pressure, mass and force, volume, analytical and environmental, dimensional, electrical and frequency, density, with a certificate per instrument.
-- Packages: Supply; Supply + Install; Turnkey (survey to handover, including calibration certificates).
+## Areas
+Instrumentation; Electrical; Automation & Process Control; Mechanical & Industrial Equipment; Laboratory Supplies.
 
-## Partner brands
-Siemens, Danfoss, Rosemount, Yokogawa, Endress+Hauser, Samson, Pennant, ABB, Kirloskar, Grasso, Vatac, Atlas Copco, SICK, Schneider Electric.
+## What we supply: four product groups, one accountable supplier
+1. Process instrumentation and field instruments: flowmeters (electromagnetic, Coriolis, turbine, vortex, ultrasonic, positive displacement); water meters (multi-jet, single-jet, Woltman bulk, electromagnetic, ultrasonic); pressure and differential pressure transmitters, gauges with diaphragm seals, pressure switches; RTD (Pt100, Pt1000) and thermocouple assemblies, thermowells, temperature transmitters; radar, guided wave radar, ultrasonic and hydrostatic level transmitters, point level switches; flow, pressure, temperature and level switches and local indicators.
+   Confirmed on every instrument: range and accuracy; output signal (4-20 mA, HART, pulse, or fieldbus); process connection and wetted materials; power supply and wiring; ingress and hazardous-area rating.
+2. Electrical and process control solutions: contactors and motor starters, overload relays, circuit breakers and fuses, control relays and timers, pilot devices; PID controllers and panel meters, variable speed drives, soft starters, panel accessories; globe control valves, actuated ball and butterfly valves, self-acting regulators; safety valves, breather valves for storage tanks, fusible link valves; actuators and positioners, solenoid valves, limit switch boxes, air filter regulators.
+3. Industrial equipment and machinery: centrifugal, submersible and sump, positive displacement and dosing pumps; low-voltage induction, hazardous-area, gear and replacement motors from ABB, Siemens and other international brands; ammonia compressor parts (pistons, rings and liners, valves, shaft seals, bearings, gaskets, oil system parts) for reciprocating and screw compressors.
+4. Scientific and laboratory equipment: analytical and precision balances, ovens, incubators and furnaces, baths, hot plates and stirrers, centrifuges and autoclaves; pH, conductivity, dissolved oxygen and turbidity meters, UV-visible spectrophotometers, moisture analyzers, viscometers, online process analyzers.
+
+## Installation & technical services
+- Electrical, instrumentation, mechanical & civil works
+- Industrial automation & control systems
+- Preventive & corrective maintenance
+- System design, integration & fabrication
+- Energy solutions
+- Testing & commissioning
+
+## How we work
+1. Application review: the fluid, the operating range, the installation, and the standards the plant works to.
+2. Selection and specification: make and model recommended, specification stated, assumptions noted for your engineers.
+3. Quotation and sourcing: a clear quotation with scope, lead time, and documents, from established manufacturers.
+4. Delivery and support: documents handed over, and one contact for warranty and technical questions.
+
+## Brands we supply
+Established international manufacturers, supplied under their own brands: ABB, Siemens, Schneider Electric, Mitsubishi Electric, Yokogawa, Endress+Hauser, Eaton Cutler-Hammer, Phoenix Contact, Danfoss, Yaskawa, Baldor, Woodward, Kirloskar Pneumatic, United Electric Controls, AirTAC, Festo, Allen-Bradley, Drawell, Parker, CKD, and other brands.
 
 ## Industries
-Power generation, ethanol and biofuels, cement, food and beverage, water and wastewater, pulp and paper, chemicals, petrochemicals, metal finishing, pharmaceuticals, steel, cold chain, warehousing and logistics, cosmetics, aquaculture, agro-processing, packaging, rubber and plastics, biotech, mining, marine and shipbuilding, aerospace.
+Power generation, oil and gas, chemical processing, food and beverage, water and utilities, manufacturing, steel and metal, cement, mining.
 
 ## Contact
-- Sales line (call, Viber, WhatsApp): +63 962 503 4631 (Sandra Dela Torre, Senior Sales & Application Engineer)
-- Cris Akol, Sales & Application Engineer: +63 961 483 8836, cris.akol@arkindustrialsolutions.com
-- Alternate line: +63 928 506 7431
-- Email: sales@arkindustrialsolutions.com
-- Office: Unit 101, La Bella Lifestyle Building, 120 Purok 133, Barangay Neogan, Tagaytay City, Cavite 2120, Philippines
+- Mobile (call, Viber, WhatsApp): +63 962 503 4631
+- Email: sales@arkindustrialsolutions.com, sandra@arkindustrialsolutions.com, cris.akol@arkindustrialsolutions.com
+- Registered office: Unit 101 La Bella Lifestyle Building, 120 Purok 133 Neogan, Tagaytay City, Cavite, 4120, Philippines
 - Website: https://arkindustrialsolutions.com/
